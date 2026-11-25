@@ -161,6 +161,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Litmus](https://www.litmus.com/) - Email testing, preview, and analytics across clients and devices.
 * [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
 * [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
+* [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
 
 ### Growth & Automation Tools
 
