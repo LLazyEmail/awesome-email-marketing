@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "source": "data/catalog.yml",
+  "note": "Pilot structured catalog. Prefer adding new tools here; copy the printed line into README + docs until full generation lands.",
+  "entries": [
+    {
+      "name": "Example Entry",
+      "url": "https://example.com",
+      "description": "Placeholder so the catalog format is visible (remove when real entries land)",
+      "section": "Deliverability & Testing Tools",
+      "tags": [
+        "deliverability",
+        "example"
+      ],
+      "disclosure": null
+    }
+  ]
+}
