@@ -58,6 +58,7 @@ Never push or force-push to a contributor's fork. Instead:
 - `website/` — Docusaurus site (docs under `website/docs/`)
 - `website/docs/tools/` — tool category pages that mirror sections of the README
 - `website/docs/development/` — HTML email, templates, and related lists
+- `data/catalog.yml` — pilot structured catalog for new entries (see below)
 
 
 ## README section → docs page map
@@ -130,18 +131,22 @@ The README ↔ Docs sync check passes a README-only PR when every added link is 
 
 ## How to add an entry
 
-1. Find the correct section in `README.md` and the matching docs file (table above).
-2. Use this format in both places:
+1. Prefer adding the tool to `data/catalog.yml` first (name, url, description, section, tags, optional disclosure).
+2. Run `python3 scripts/generate-from-catalog.py` to print the dual-update line and refresh `data/catalog.json`.
+3. Find the correct section in `README.md` and the matching docs file (table above). Copy the printed line into both.
+4. Use this format in both places:
 
    ```markdown
    - [Name](https://example.com) — Short description. Optional disclosure.
    ```
 
-3. Keep the description to one short sentence.
-4. If the product is commercial and you are affiliated, say so in the description or PR body.
-5. Open one PR that changes **both** files. Do not open a README-only PR.
-6. In the PR body, link the live URL and mention the docs page you updated.
-7. Always report the PR with its full URL, e.g. `https://github.com/LLazyEmail/awesome-email-marketing/pull/123`.
+5. Keep the description to one short sentence.
+6. If the product is commercial and you are affiliated, say so in the description or PR body.
+7. Open one PR that changes **both** files (and the catalog if you used it). Do not open a README-only PR.
+8. In the PR body, link the live URL and mention the docs page you updated.
+9. Always report the PR with its full URL, e.g. `https://github.com/LLazyEmail/awesome-email-marketing/pull/123`.
+
+The existing `website/static/api/v1/catalog.json` (generated from docs pages) remains the public site catalog. `data/catalog.yml` is the pilot source for *new* structured entries.
 
 ## Useful links
 
