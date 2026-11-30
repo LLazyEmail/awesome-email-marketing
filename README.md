@@ -193,6 +193,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [BenchMark](https://benchmarkemail.com) - is a simple email marketing tool for anyone who needs to send personalized email at scale.
 * [Campaign Monitor](https://campaignmonitor.com) - is a global technology company that provides an email marketing platform that's easy to use yet extremely powerful
 * [Constant Contact](https://constantcontact.com) - effective email marketing and other online marketing campaigns to meet business goals
+* [Elma](https://elma.sh) - Transactional email API that also sends campaigns and automations from the same contact list, with signed webhooks and bounce handling. Free plan: 1,000 emails/month. Built by the submitter.
 * [email59](https://email59.com) - Email API and SMTP relay for transactional messages, test sends and MCP
 * [Getresponse](https://getresponse.com) - is an email marketing platform. It enables to create a valuable marketing list of prospects, partners, and clients, so can develop relationships with them and build a responsive and profitable customer base.
 * [HubSpot](https://www.hubspot.com/products/marketing/email) - Marketing platform with email campaigns, automation, and a CRM.
