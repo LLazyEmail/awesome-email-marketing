@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-01",
+    "title": "chore(deps): bump the github-actions group with 2 updates",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/483",
+    "items": [
+      "Merged pull request #483",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/483"
+    ]
+  },
+  {
+    "date": "2026-12-01",
     "title": "Add Poptin to ecommerce email automation",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/480",
     "items": [
