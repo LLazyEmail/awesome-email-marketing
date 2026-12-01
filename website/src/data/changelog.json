@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-01",
+    "title": "Add Elma to Email Service Providers",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/484",
+    "items": [
+      "Merged pull request #484",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/484"
+    ]
+  },
+  {
+    "date": "2026-12-01",
     "title": "Add ZeroBounce to Tools for effective work with emails",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/481",
     "items": [
