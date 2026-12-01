@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-01",
+    "title": "Add Poptin to ecommerce email automation",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/480",
+    "items": [
+      "Merged pull request #480",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/480"
+    ]
+  },
+  {
+    "date": "2026-12-01",
     "title": "Add Elma to Email Service Providers",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/484",
     "items": [

@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Poptin to ecommerce email automation ([#480](https://github.com/LLazyEmail/awesome-email-marketing/pull/480))
 - Add Elma to Email Service Providers ([#484](https://github.com/LLazyEmail/awesome-email-marketing/pull/484))
 - Add ZeroBounce to Tools for effective work with emails ([#481](https://github.com/LLazyEmail/awesome-email-marketing/pull/481))
 - docs: redirect short github-frameworks path and add live 404 checker ([#476](https://github.com/LLazyEmail/awesome-email-marketing/pull/476))
