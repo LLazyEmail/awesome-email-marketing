@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Add ZeroBounce to Tools for effective work with emails",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/481",
+    "items": [
+      "Merged pull request #481",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/481"
+    ]
+  },
+  {
     "date": "2026-11-27",
     "title": "docs: redirect short github-frameworks path and add live 404 checker",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/476",
