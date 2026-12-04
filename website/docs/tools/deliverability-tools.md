@@ -70,6 +70,7 @@ Browse with tags on [Explore](/explore).
 - [PlicSigur](https://plicsigur.ro/en/) - Free, no-signup sender authentication check (UI in Romanian): SPF with recursive lookup count, DKIM, DMARC per RFC 9989, MTA-STS, TLS-RPT, BIMI and DNSSEC, with Gmail/Outlook bulk-sender verdicts and copy-paste DNS fixes; runs in the browser, nothing stored.
 - [InboxShield SPF Flattener & Audit](https://inbox-checker.appwrite.network/spf-flattener) - Free, no-signup SPF 10-lookup flattener and live SPF, DMARC, MX and MTA-STS deliverability audit with copy-paste BIND output; open-source CLI available and optional offline Pro toolkit. Built by the submitter.
 - [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
+- [12happy MX Lookup](https://www.12hpy.com/tools/mx-lookup) - Free, no-signup lookup of a domain's MX records and their priority, from its own nameservers and from Google, Cloudflare and Quad9 in three locations. Built by the submitter.
 
 ## Testing, warmup & delivery
 

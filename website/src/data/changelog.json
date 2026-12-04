@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-04",
+    "title": "Add 12happy MX Lookup to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/487",
+    "items": [
+      "Merged pull request #487",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/487"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "docs: add BounceLayer to Deliverability & Testing Tools (from #486)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/491",
+    "items": [
+      "Merged pull request #491",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/491"
+    ]
+  },
+  {
+    "date": "2026-12-04",
     "title": "Add BounceLayer",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/486",
     "items": [

@@ -8,6 +8,8 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add 12happy MX Lookup to Deliverability & Testing Tools ([#487](https://github.com/LLazyEmail/awesome-email-marketing/pull/487))
+- docs: add BounceLayer to Deliverability & Testing Tools (from #486) ([#491](https://github.com/LLazyEmail/awesome-email-marketing/pull/491))
 - Add BounceLayer ([#486](https://github.com/LLazyEmail/awesome-email-marketing/pull/486))
 - chore(deps): bump the github-actions group with 2 updates ([#483](https://github.com/LLazyEmail/awesome-email-marketing/pull/483))
 - Add Poptin to ecommerce email automation ([#480](https://github.com/LLazyEmail/awesome-email-marketing/pull/480))
