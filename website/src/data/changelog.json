@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "title": "Add Broadcast free email tools (deliverability test, spam checker, DMARC, subject line, preview text, template builder) (supersedes #489)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/492",
+    "items": [
+      "Merged pull request #492",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/492"
+    ]
+  },
+  {
+    "date": "2026-12-04",
     "title": "Add MyIPScan Email Header Analyzer to Deliverability & Testing Tools (supersedes #469)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/488",
     "items": [
