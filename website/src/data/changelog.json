@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "title": "Add MyIPScan Email Header Analyzer to Deliverability & Testing Tools (supersedes #469)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/488",
+    "items": [
+      "Merged pull request #488",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/488"
+    ]
+  },
+  {
+    "date": "2026-12-04",
     "title": "Add 12happy MX Lookup to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/487",
     "items": [
