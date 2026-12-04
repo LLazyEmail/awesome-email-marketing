@@ -116,6 +116,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 ### Email Builders & Templates
 
 * [BEE](https://beefree.io) - Create beautiful emails, fast.
+* [Broadcast Email Template Builder](https://sendbroadcast.net/tools/free-email-template-builder) - Free, no-signup drag-and-drop email builder that exports responsive, Outlook-safe HTML, with a template gallery. Built by the submitter.
 * [Colorlib](https://colorlib.com) - is the most popular WordPress theme specific online resource which serves over 1 million pageviews each month
 * [EMAIL.md](https://github.com/kingadow/email-design-md) - A free design system for email that AI can follow, with a Figma checklist, Claude skills and a full demo brand
 * [Mailbakery](https://mailbakery.com) - simply beautiful custom email marketing newsletter templates, design and code email templates for marketing campaigns
@@ -153,6 +154,11 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [InboxShield SPF Flattener & Audit](https://inbox-checker.appwrite.network/spf-flattener) - Free, no-signup SPF 10-lookup flattener and live SPF, DMARC, MX and MTA-STS deliverability audit with copy-paste BIND output; open-source CLI available and optional offline Pro toolkit. Built by the submitter.
 * [DMARC Record Generator](https://bestlatestapps.com/tools/dmarc-record-generator/) - Builds a DMARC TXT record for the _dmarc host from a policy and a report address, then checks the DMARC record the domain publishes today through public DNS. Free, no sign-up; built by the submitter, and the site shows ads.
 * [Postmaster of Puppets](https://postmasterofpuppets.com/) - Free, no-signup check of a domain's MX, SPF, DKIM and DMARC records that says whether anyone can send email as it, with the records that fix it. Runs in the browser; MIT, open source ([source](https://github.com/randyesperben/postmaster-of-puppets)). Built by the submitter.
+* [Broadcast Email Deliverability Test](https://sendbroadcast.net/tools/free-email-deliverability-test) - Free, no-signup test: send an email to your own inbox, paste the original message and get a score out of 10 for authentication as received, DNS, unsubscribe headers and content. Built by the submitter.
+* [Broadcast Email Spam Checker](https://sendbroadcast.net/tools/free-email-spam-checker) - Free, no-signup spam score for a pasted email that checks the subject, copy and formatting against spam triggers. Built by the submitter.
+* [Broadcast DMARC Testing Tool](https://sendbroadcast.net/tools/free-dmarc-testing-tool) - Free, no-signup check of a domain's SPF, DKIM and DMARC in one lookup, with plain-English fixes. Built by the submitter.
+* [Broadcast Subject Line Analyzer](https://sendbroadcast.net/tools/free-subject-line-analyzer) - Free, no-signup score for subject length, word choice, sentiment and spam triggers, with mobile and desktop previews. Built by the submitter.
+* [Broadcast Preview Text Generator](https://sendbroadcast.net/tools/free-preview-text-generator) - Free, no-signup tool to write preheader text and preview it with the subject in Gmail, Apple Mail, Outlook and Yahoo. Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
