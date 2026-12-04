@@ -54,6 +54,7 @@ Browse with tags on [Explore](/explore).
 
 ## Auth, DNS & monitoring
 
+- [Broadcast DMARC Testing Tool](https://sendbroadcast.net/tools/free-dmarc-testing-tool) - Free, no-signup check of a domain's SPF, DKIM and DMARC in one lookup, with plain-English fixes. Built by the submitter.
 - [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
 - [DMARC Record Generator](https://bestlatestapps.com/tools/dmarc-record-generator/) - Builds a DMARC TXT record for the _dmarc host from a policy and a report address, then checks the DMARC record the domain publishes today through public DNS. Free, no sign-up; built by the submitter, and the site shows ads.
 - [Email Forgery Check](https://stephen-psaradellis.github.io/demos/email-forgery-check.html) - Free, no-signup check of whether anyone can send mail as your domain: reads SPF, DMARC, common DKIM selectors and MX from public DNS in your browser and explains each gap in plain words. MIT, open source. ([source](https://github.com/Stephen-Psaradellis/email-forgery-check))
@@ -73,6 +74,10 @@ Browse with tags on [Explore](/explore).
 
 ## Testing, warmup & delivery
 
+- [Broadcast Email Deliverability Test](https://sendbroadcast.net/tools/free-email-deliverability-test) - Free, no-signup test: send an email to your own inbox, paste the original message and get a score out of 10 for authentication as received, DNS, unsubscribe headers and content. Built by the submitter.
+- [Broadcast Email Spam Checker](https://sendbroadcast.net/tools/free-email-spam-checker) - Free, no-signup spam score for a pasted email that checks the subject, copy and formatting against spam triggers. Built by the submitter.
+- [Broadcast Preview Text Generator](https://sendbroadcast.net/tools/free-preview-text-generator) - Free, no-signup tool to write preheader text and preview it with the subject in Gmail, Apple Mail, Outlook and Yahoo. Built by the submitter.
+- [Broadcast Subject Line Analyzer](https://sendbroadcast.net/tools/free-subject-line-analyzer) - Free, no-signup score for subject length, word choice, sentiment and spam triggers, with mobile and desktop previews. Built by the submitter.
 - [Email Campaign Preflight](https://github.com/Kndll33/email-campaign-preflight-demo) - Offline HTML campaign QA with machine-readable JSON and client-readable Markdown reports.
 - [Email Subject Line Tester](https://alltoolsverse.com/tools/email-subject-line-tester/) - Analyzes subject-line length, spam triggers, capitalization, punctuation, and mobile and desktop inbox previews.
 - [Emailens](https://emailens.dev) - Lints HTML email against 21 clients (Outlook Classic, Gmail, Apple Mail and more) with per-client CSS support, dark mode simulation and copy-paste fixes. Free tier, plus a CLI, GitHub Action and MCP server.
