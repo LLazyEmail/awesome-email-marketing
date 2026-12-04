@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "title": "Feat/catalog json export",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/494",
+    "items": [
+      "Merged pull request #494",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/494"
+    ]
+  },
+  {
+    "date": "2026-12-04",
     "title": "Add MAILALO Clean guide to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/493",
     "items": [
