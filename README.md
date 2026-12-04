@@ -154,6 +154,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [InboxShield SPF Flattener & Audit](https://inbox-checker.appwrite.network/spf-flattener) - Free, no-signup SPF 10-lookup flattener and live SPF, DMARC, MX and MTA-STS deliverability audit with copy-paste BIND output; open-source CLI available and optional offline Pro toolkit. Built by the submitter.
 * [DMARC Record Generator](https://bestlatestapps.com/tools/dmarc-record-generator/) - Builds a DMARC TXT record for the _dmarc host from a policy and a report address, then checks the DMARC record the domain publishes today through public DNS. Free, no sign-up; built by the submitter, and the site shows ads.
 * [Postmaster of Puppets](https://postmasterofpuppets.com/) - Free, no-signup check of a domain's MX, SPF, DKIM and DMARC records that says whether anyone can send email as it, with the records that fix it. Runs in the browser; MIT, open source ([source](https://github.com/randyesperben/postmaster-of-puppets)). Built by the submitter.
+* [12happy MX Lookup](https://www.12hpy.com/tools/mx-lookup) - Free, no-signup lookup of a domain's MX records and their priority, from its own nameservers and from Google, Cloudflare and Quad9 in three locations. Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
