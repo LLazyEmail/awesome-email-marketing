@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add MimikFlow ([#490](https://github.com/LLazyEmail/awesome-email-marketing/pull/490))
 - Add Broadcast free email tools (deliverability test, spam checker, DMARC, subject line, preview text, template builder) (supersedes #489) ([#492](https://github.com/LLazyEmail/awesome-email-marketing/pull/492))
 - Add MyIPScan Email Header Analyzer to Deliverability & Testing Tools (supersedes #469) ([#488](https://github.com/LLazyEmail/awesome-email-marketing/pull/488))
 - Add 12happy MX Lookup to Deliverability & Testing Tools ([#487](https://github.com/LLazyEmail/awesome-email-marketing/pull/487))

@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "title": "Add MimikFlow",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/490",
+    "items": [
+      "Merged pull request #490",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/490"
+    ]
+  },
+  {
+    "date": "2026-12-04",
     "title": "Add Broadcast free email tools (deliverability test, spam checker, DMARC, subject line, preview text, template builder) (supersedes #489)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/492",
     "items": [
