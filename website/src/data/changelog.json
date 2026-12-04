@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Add BounceLayer",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/486",
+    "items": [
+      "Merged pull request #486",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/486"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "chore(deps): bump the github-actions group with 2 updates",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/483",
