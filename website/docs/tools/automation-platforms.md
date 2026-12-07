@@ -67,6 +67,7 @@ Filter on [Explore → automation](/explore?tag=automation), [esp](/explore?tag=
 - [WarmySender](https://github.com/warmysender-oss/warmysender) — open-source, self-hostable cold email engine (Instantly alternative) with sequences, same-thread follow-ups, a unified inbox and send caps enforced in code; AGPL-3.0
 - [Drip Send](https://www.yuzool.com/apps/dripsend.html) — native Mac app for one-to-one cold emails and paced follow-ups sent from your own mailbox, stopping when someone replies. $34.99 one-time. Built by the submitter.
 - [MimikFlow](https://mimikflow.com) — AI SDR for B2B outbound: finds hot leads from buying signals, post engagers and profile visitors, finds and verifies their work emails (France and US), sends a first email and follow-ups alongside LinkedIn and WhatsApp, and an AI setter books the meetings. Paid, 14-day free trial. Built by the submitter.
+- [Bulko](https://bulko.io) — Pay-as-you-go SMTP relay and cold email campaign platform with a REST API and MCP server; one-time packages from $5 for 5,000 emails, B2B outreach allowed under its acceptable use policy. Built by the submitter.
 
 ## Comparisons
 
