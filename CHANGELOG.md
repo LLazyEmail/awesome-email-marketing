@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add DevData HTML Email Builder to Email Builders & Templates ([#496](https://github.com/LLazyEmail/awesome-email-marketing/pull/496))
 - Feat/catalog json export ([#494](https://github.com/LLazyEmail/awesome-email-marketing/pull/494))
 - Add MAILALO Clean guide to Deliverability & Testing Tools ([#493](https://github.com/LLazyEmail/awesome-email-marketing/pull/493))
 - Add MimikFlow ([#490](https://github.com/LLazyEmail/awesome-email-marketing/pull/490))

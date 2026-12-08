@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Add DevData HTML Email Builder to Email Builders & Templates",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/496",
+    "items": [
+      "Merged pull request #496",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/496"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "Feat/catalog json export",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/494",
