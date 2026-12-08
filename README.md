@@ -164,6 +164,8 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Broadcast Subject Line Analyzer](https://sendbroadcast.net/tools/free-subject-line-analyzer) - Free, no-signup score for subject length, word choice, sentiment and spam triggers, with mobile and desktop previews. Built by the submitter.
 * [Broadcast Preview Text Generator](https://sendbroadcast.net/tools/free-preview-text-generator) - Free, no-signup tool to write preheader text and preview it with the subject in Gmail, Apple Mail, Outlook and Yahoo. Built by the submitter.
 * [BuyerNova Free Email Deliverability Tools](https://buyernova.com/tools) - Free, no-signup browser tools for checking domain MX, SPF, DKIM and DMARC records, generating SPF/DMARC TXT records, and reviewing B2B email copy before sending. Built by the submitter.
+* [Zestify Cold Email Spam Checker](https://zestify7.online/cold-email-spam-checker/) - Free, no-signup client-side grader that checks cold email subjects and body copy against 165+ spam triggers, link counts, and readability. Built by the submitter.
+* [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
