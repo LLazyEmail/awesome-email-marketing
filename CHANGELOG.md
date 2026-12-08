@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- chore(deps): bump the npm-minor-patch group across 1 directory with 2 updates ([#498](https://github.com/LLazyEmail/awesome-email-marketing/pull/498))
 - Add BuyerNova Free Email Deliverability Tools to Deliverability & Testing Tools ([#497](https://github.com/LLazyEmail/awesome-email-marketing/pull/497))
 - Add DevData HTML Email Builder to Email Builders & Templates ([#496](https://github.com/LLazyEmail/awesome-email-marketing/pull/496))
 - Feat/catalog json export ([#494](https://github.com/LLazyEmail/awesome-email-marketing/pull/494))

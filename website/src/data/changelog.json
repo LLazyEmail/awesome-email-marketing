@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-08",
+    "title": "chore(deps): bump the npm-minor-patch group across 1 directory with 2 updates",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/498",
+    "items": [
+      "Merged pull request #498",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/498"
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "title": "Add BuyerNova Free Email Deliverability Tools to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/497",
     "items": [
