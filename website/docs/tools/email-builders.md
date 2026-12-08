@@ -40,6 +40,7 @@ Drag-and-drop email builders and template tools for designing marketing and news
 - [BEE](https://beefree.io) - Create beautiful emails, fast.
 - [Broadcast Email Template Builder](https://sendbroadcast.net/tools/free-email-template-builder) - Free, no-signup drag-and-drop email builder that exports responsive, Outlook-safe HTML, with a template gallery. Built by the submitter.
 - [Colorlib](https://colorlib.com) - is the most popular WordPress theme specific online resource which serves over 1 million pageviews each month
+- [DevData HTML Email Builder](https://devdata.windseed.app/tools/html-email-template-builder) - Free browser-local responsive HTML email builder with inline CSS, Outlook MSO VML buttons, WCAG AA contrast checks, and a Gmail 102 KB clipping byte counter. Core builder and copy-HTML free forever, $10 one-time Pro for formal file downloads; 0 KB uploaded. Built by the submitter.
 - [Mailbakery](https://mailbakery.com) - simply beautiful custom email marketing newsletter templates, design and code email templates for marketing campaigns
 - [MJML](https://mjml.io/) - Open-source markup language for responsive email.
 - [Postcards](https://designmodo.com/postcards) - Create awesome emails with drag & drop simplicity
