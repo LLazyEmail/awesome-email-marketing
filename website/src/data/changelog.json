@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-09",
+    "title": "Add Mailglee to Newsletter Platforms",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/503",
+    "items": [
+      "Merged pull request #503",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/503"
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "title": "Add Bulko to Delivery, outbound & infrastructure-owned (supersedes #500)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/505",
     "items": [
