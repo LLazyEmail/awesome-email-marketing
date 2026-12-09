@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Add Send MCP to Delivery, outbound & infrastructure-owned",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/499",
+    "items": [
+      "Merged pull request #499",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/499"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "chore(deps): bump the npm-minor-patch group across 1 directory with 2 updates",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/498",
