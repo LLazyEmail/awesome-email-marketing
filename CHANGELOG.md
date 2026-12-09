@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Bulko to Delivery, outbound & infrastructure-owned (supersedes #500) ([#505](https://github.com/LLazyEmail/awesome-email-marketing/pull/505))
 - Add Send MCP to Delivery, outbound & infrastructure-owned ([#499](https://github.com/LLazyEmail/awesome-email-marketing/pull/499))
 - chore(deps): bump the npm-minor-patch group across 1 directory with 2 updates ([#498](https://github.com/LLazyEmail/awesome-email-marketing/pull/498))
 - Add BuyerNova Free Email Deliverability Tools to Deliverability & Testing Tools ([#497](https://github.com/LLazyEmail/awesome-email-marketing/pull/497))
