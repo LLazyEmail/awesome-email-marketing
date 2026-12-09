@@ -46,6 +46,7 @@ Curated newsletter and creator email platforms for writers, publishers, and audi
 - [Flodesk](https://flodesk.com) - a new email marketing service provider that’s built for creators, by creators
 - [Ghost](https://ghost.org/) - Open-source publishing platform with newsletters and memberships.
 - [Mailerlite](https://mailerlite.com/pricing) - Pricing mailerlite
+- [Mailglee](https://mailglee.com) - Email newsletters with a block editor in your brand, AI writing and double opt-in signup forms, billed only for the people subscribed today. No free plan; a free trial, then from $7/month. Built by the submitter.
 - [NoCodeLetters](https://nocodeletters.com) - Send your newsletters directly from Notion
 - [Revue](https://web.archive.org/web/20221201193739/https://www.getrevue.co/) - Editorial newsletters tool for writers and publishers (archived copy; Revue shut down in January 2023)
 - [Sendfox](https://sendfox.com) - Start a newsletter without money
