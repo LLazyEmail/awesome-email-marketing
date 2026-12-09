@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-09",
+    "title": "Add Zestify Cold Email Spam Checker and DMARC/SPF Generator (supersedes #502)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/504",
+    "items": [
+      "Merged pull request #504",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/504"
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "title": "Add Mailglee to Newsletter Platforms",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/503",
     "items": [
