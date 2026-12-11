@@ -554,6 +554,7 @@ Resources for building HTML emails — tutorials, templates, and coding referenc
 - [Benchmark Email Marketing Templates](https://www.benchmarkemail.com/email-templates/)
 - [1210+ Free HTML Professional Email Templates](https://beefree.io/templates/)
 - [Groundmail Email Templates](https://github.com/Groundmail/email-templates) - 12 free, MIT-licensed transactional email templates (auth, account, billing) in React Email, MJML, HTML and plain text, with dark mode.
+- [Free Email Templates to Try](https://llazyemail.github.io/free-email-templates-to-try/) — Browsable gallery of free HTML email templates with preview links, file sizes and Gmail clipping flags; made by the LLazyEmail maintainers.
 
 ##### Visual builders
 
