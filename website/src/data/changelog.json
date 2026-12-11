@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Add DMARCmetric to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/507",
+    "items": [
+      "Merged pull request #507",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/507"
+    ]
+  },
+  {
+    "date": "2026-12-11",
     "title": "Add Due Date Reminders for Google Sheets",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/506",
     "items": [

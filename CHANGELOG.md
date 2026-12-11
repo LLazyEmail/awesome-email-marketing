@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add DMARCmetric to Deliverability & Testing Tools ([#507](https://github.com/LLazyEmail/awesome-email-marketing/pull/507))
 - Add Due Date Reminders for Google Sheets ([#506](https://github.com/LLazyEmail/awesome-email-marketing/pull/506))
 - Add Zestify Cold Email Spam Checker and DMARC/SPF Generator (supersedes #502) ([#504](https://github.com/LLazyEmail/awesome-email-marketing/pull/504))
 - Add Mailglee to Newsletter Platforms ([#503](https://github.com/LLazyEmail/awesome-email-marketing/pull/503))
