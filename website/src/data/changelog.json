@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Update Mailtrap entry in Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/508",
+    "items": [
+      "Merged pull request #508",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/508"
+    ]
+  },
+  {
+    "date": "2026-12-11",
     "title": "Add DMARCmetric to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/507",
     "items": [
