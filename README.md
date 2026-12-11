@@ -288,6 +288,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [Cold Email Checker](https://ignura.com/tools/cold-email-checker) - Free, no-signup check of a cold email's length, reading level, spam words, links, questions and ask; runs in the browser, open source (MIT).
 - [Welcome email generator](https://kicklace.com/welcome-email-generator) - Type a SaaS's address and get the emails it should send, free and with no sign-up.
 - [EmailTimer.app](https://emailtimer.app) - Live email countdown timers, polls, weather widgets and personalised images that redraw on every open; paste one image tag into any ESP. Free for 5,000 opens a month. Built by the submitter.
+- [Due Date Reminders for Google Sheets](https://addons.greatwork.company/sheets-date-reminders) - Due Date Reminders emails people before the dates in your Google Sheet, on the day, and when a row is overdue. Each notice goes out once. Paid, $4.99/month. Built by the submitter.
 
 ## Strategy
 
