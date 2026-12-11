@@ -169,6 +169,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
+* [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
 * [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
 * [Email on Acid](https://www.emailonacid.com/) - Email previews, accessibility checks, and deliverability testing.
 * [GlockApps](https://glockapps.com/) - Inbox placement and deliverability testing for campaigns.

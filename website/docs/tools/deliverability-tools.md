@@ -94,6 +94,7 @@ Browse with tags on [Explore](/explore).
 - [Warmerly](https://warmerly.com) - Email warmup for Google, Microsoft and SMTP mailboxes plus cold email campaigns, with SPF/DKIM/DMARC monitoring, blocklist checks and inbox placement tests. Free plan.
 
 - [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
+- [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
 - [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
 - [Email on Acid](https://www.emailonacid.com/) - Email previews, accessibility checks, and deliverability testing.
 - [GlockApps](https://glockapps.com/) - Inbox placement and deliverability testing for campaigns.
