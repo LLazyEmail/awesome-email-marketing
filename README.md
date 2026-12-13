@@ -167,6 +167,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [BuyerNova Free Email Deliverability Tools](https://buyernova.com/tools) - Free, no-signup browser tools for checking domain MX, SPF, DKIM and DMARC records, generating SPF/DMARC TXT records, and reviewing B2B email copy before sending. Built by the submitter.
 * [Zestify Cold Email Spam Checker](https://zestify7.online/cold-email-spam-checker/) - Free, no-signup client-side grader that checks cold email subjects and body copy against 165+ spam triggers, link counts, and readability. Built by the submitter.
 * [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
+* [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
