@@ -46,6 +46,7 @@ Filter on [Explore → automation](/explore?tag=automation), [esp](/explore?tag=
 - [GetResponse](https://www.getresponse.com/) — email marketing platform for lists, relationships, and campaigns
 - [Zoho Campaigns](https://www.zoho.com/campaigns/) — email marketing platform for leads and contacts
 - [Genaya](https://www.genaya.com) - CRM with email and SMS campaigns, review requests, scheduling, invoices and an AI receptionist for service businesses. Paid, 14-day free trial. Built by the submitter.
+- [Lead Scorer](https://lead-scorer.com/docs/mcp) — B2B CRM and OAuth connector for scoring prospects and preparing email outreach drafts for review from an AI agent, with a free CRM plan. (Built by the submitter)
 
 ## Ecommerce & product-led
 
