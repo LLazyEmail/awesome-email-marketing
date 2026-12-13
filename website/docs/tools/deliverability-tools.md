@@ -53,6 +53,8 @@ Browse with tags on [Explore](/explore).
 - [CheckMail1](https://checkmail1.com) - Email verification API for bulk list cleaning, with disposable, role-based and catch-all detection. REST API and CSV upload; 100 free credits, pay-as-you-go from $5 per 1,000 checks.
 - [LeadSets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents: find work emails and verify them (verified, catch-all, unknown, invalid) over REST or MCP. Free 1,000 records, no card.
 
+- [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
+
 ## Auth, DNS & monitoring
 
 - [Broadcast DMARC Testing Tool](https://sendbroadcast.net/tools/free-dmarc-testing-tool) - Free, no-signup check of a domain's SPF, DKIM and DMARC in one lookup, with plain-English fixes. Built by the submitter.
