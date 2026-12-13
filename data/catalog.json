@@ -13,6 +13,18 @@
         "example"
       ],
       "disclosure": null
+    },
+    {
+      "name": "Lead Scorer",
+      "url": "https://lead-scorer.com/docs/mcp",
+      "description": "B2B CRM and OAuth connector for scoring prospects and preparing email outreach drafts for review from an AI agent, with a free CRM plan",
+      "section": "Automation Email Marketing platform",
+      "tags": [
+        "automation",
+        "crm",
+        "ai"
+      ],
+      "disclosure": "Built by the submitter"
     }
   ]
 }
