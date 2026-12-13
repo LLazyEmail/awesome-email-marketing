@@ -90,6 +90,7 @@ Browse with tags on [Explore](/explore).
 - [Luminoxia Cold Email Spam Checker](https://luminoxia.com/tools/cold-email-spam-checker/) - Free, no-signup check of email copy: highlights trigger words and checks links, images, capitals, length, the subject line, merge tags and the opt-out line. The checks run in the browser; there is no inbox-placement score. Built by the submitter.
 - [Zestify Cold Email Spam Checker](https://zestify7.online/cold-email-spam-checker/) - Free, no-signup client-side grader that checks cold email subjects and body copy against 165+ spam triggers, link counts, and readability. Built by the submitter.
 - [Mailtrap](https://mailtrap.io) - Email API and SMTP for transactional and bulk email, with dedicated IPs, automated IP warm-up and reputation alerts, plus Email Sandbox to test emails before they reach real recipients.
+- [MailPreflight](https://dijkstralabsact.github.io/mailpreflight/) - Free, no-signup client-side HTML email preflight studio and local MCP server. Runs 117 MIT caniemail rules across Outlook Windows, Gmail, Apple Mail, and Yahoo, pinpoints the exact UTF-8 Gmail 102KB clip line, generates Outlook VML buttons, simulates 3 dark-mode engines, and minifies HTML while preserving MSO conditional blocks. Open source (MIT), 0 bytes uploaded. Built by the submitter.
 - [Mailwarm](https://mailwarm.com) - Don't land in spam anymore
 - [Sendgrid](https://sendgrid.com) - Email delivery service
 - [Sparkpost](https://sparkpost.com) - is the world’s first and only predictive email intelligence platform
