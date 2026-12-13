@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Add MCPMails to Automation Email Marketing platform",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/511",
+    "items": [
+      "Merged pull request #511",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/511"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "Update Mailtrap entry in Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/508",
