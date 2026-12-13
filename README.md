@@ -177,6 +177,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
 * [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 * [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
+* [MailPreflight](https://dijkstralabsact.github.io/mailpreflight/) - Free, no-signup client-side HTML email preflight studio and local MCP server. Runs 117 MIT caniemail rules across Outlook Windows, Gmail, Apple Mail, and Yahoo, pinpoints the exact UTF-8 Gmail 102KB clip line, generates Outlook VML buttons, simulates 3 dark-mode engines, and minifies HTML while preserving MSO conditional blocks. Open source (MIT), 0 bytes uploaded. Built by the submitter.
 
 ### Growth & Automation Tools
 
