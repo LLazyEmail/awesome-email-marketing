@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Add Lead Scorer to automation and CRM tools (supersedes #512)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/515",
+    "items": [
+      "Merged pull request #515",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/515"
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "Add MCPMails to Automation Email Marketing platform",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/511",
     "items": [
