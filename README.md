@@ -129,6 +129,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 
 ### Deliverability & Testing Tools
 
+* [NewsletterSoft Spam Test](https://www.newslettersoft.com/herramientas/test-de-spam/) - Send a campaign to a single-use address and get its SpamAssassin and rspamd scores plus SPF, DKIM, DMARC, BIMI, DNS, blocklist, content and header checks, with a 0-100 score and what to fix first. Free, no-signup, 2 tests/day (UI and report in Spanish). Built by the submitter.
 * [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
 * [Mailtrap](https://mailtrap.io) - Email API and SMTP for transactional and bulk email, with dedicated IPs, automated IP warm-up and reputation alerts, plus Email Sandbox to test emails before they reach real recipients.
 * [Emailens](https://emailens.dev) - Lints HTML email against 21 clients (Outlook Classic, Gmail, Apple Mail and more) with per-client CSS support, dark mode simulation and copy-paste fixes. Free tier, plus a CLI, GitHub Action and MCP server.
