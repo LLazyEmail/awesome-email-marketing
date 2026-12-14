@@ -18,8 +18,8 @@ Docs site: [`website/`](./website/). Full docs page list: [`website/docs/pages-i
 - [Automation Email Marketing platform](#automation-email-marketing-platform)
 - [Tools for effective work with emails](#tools-for-effective-work-with-emails)
 - [Strategy](#strategy)
-- [Similar companies](#similar-companies)
-- [Building an email list](#building-an-email-list)
+- [Similar companies](#similar-companies) Built by the submitter.
+- - [Cotton for Email Marketers](https://www.heycotton.app/for/email-marketers) - Chrome extension that drafts your newsletter in a Google Doc with sources, makes its pictures, grows the list with forms and answers replies in Gmail; your email platform does the sending. Freemium, from $15/month. Built by the submitter.
 - [Data Driven Email Marketing](#data-driven-email-marketing)
 - [Lifecycle of an email](#lifecycle-of)
     - [Getting started & definitions](#getting-started--definitions)
