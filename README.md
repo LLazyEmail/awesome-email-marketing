@@ -198,6 +198,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Klinky](https://klinky.io) - A/B testing link shortener: split one campaign link between two destinations and measure which one wins
 * [looot](https://looot.ai) - Pay-per-call data API for outbound lists: find and verify work emails and phones, enrich companies and people, and search companies from one key and one prepaid balance. Remote MCP server and CLI included; a failed call costs nothing, no subscription.
 * [Loops](https://loops.so/) - Email platform for SaaS, with marketing and transactional sending.
+* [Noetio email marketing tools](https://noetio.com/ai-marketing-tools/email-marketing) - AI email marketing tools compared, with price and free plan from each vendor's own site, sources and check dates. Free to use. Built by the submitter.
 * [Omnisend](https://omnisend.com) - is an omnichannel marketing automation platform for growth-focused ecommerce businesses
 * [Palabra](https://web.archive.org/web/20210118035739/https://palabra.io/) (archived) - Automate your product-led growth
 * [SalesLabel](https://sales-label.com) - White-label outbound email automation for B2B agencies. Multi-channel email + LinkedIn workflows with unlimited sending inboxes and built-in deliverability.
