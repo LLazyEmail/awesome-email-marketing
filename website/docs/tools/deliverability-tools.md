@@ -100,6 +100,7 @@ Browse with tags on [Explore](/explore).
 - [GlockApps](https://glockapps.com/) - Inbox placement and deliverability testing for campaigns.
 - [Litmus](https://www.litmus.com/) - Email testing, preview, and analytics across clients and devices.
 - [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
+- [NewsletterSoft Spam Test](https://www.newslettersoft.com/herramientas/test-de-spam/) - Send a campaign to a single-use address and get its SpamAssassin and rspamd scores plus SPF, DKIM, DMARC, BIMI, DNS, blocklist, content and header checks, with a 0-100 score and what to fix first. Free, no-signup, 2 tests/day (UI and report in Spanish). Built by the submitter.
 - [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 
 ## Related
