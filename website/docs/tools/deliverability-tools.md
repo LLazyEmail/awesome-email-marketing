@@ -59,6 +59,7 @@ Browse with tags on [Explore](/explore).
 
 ## Auth, DNS & monitoring
 
+- [AuthFix](https://authfix.app) - Free, no-signup checker for a domain's SPF, DKIM, DMARC and MX records, with a 0-100 score and plain-English findings, plus a free public JSON API and remote MCP server ([developers](https://authfix.app/developers)). Freemium: optional paid Fix Kit ($59 once) and Watch monitoring ($15/month). Built by the submitter.
 - [Broadcast DMARC Testing Tool](https://sendbroadcast.net/tools/free-dmarc-testing-tool) - Free, no-signup check of a domain's SPF, DKIM and DMARC in one lookup, with plain-English fixes. Built by the submitter.
 - [BuyerNova Free Email Deliverability Tools](https://buyernova.com/tools) - Free, no-signup browser tools for checking domain MX, SPF, DKIM and DMARC records, generating SPF/DMARC TXT records, and reviewing B2B email copy before sending. Built by the submitter.
 - [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
