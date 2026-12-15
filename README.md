@@ -239,6 +239,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 ## Email Marketing For eCommerce
 
 - [Klaviyo](https://www.klaviyo.com/) 
+- [TouchDrop](https://touchdrop.co/) - Automated direct-mail postcards triggered from Klaviyo and Shopify flows to reach email-unsubscribed and lapsed ecommerce buyers across the US, UK, Australia, and Europe with QR and discount tracking.
 - Campaign Monitor (listed below)
 - [Encharge](https://encharge.io/)
 - [Newsletter2go](https://docs.newsletter2go.com/)
