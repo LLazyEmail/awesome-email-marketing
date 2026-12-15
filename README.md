@@ -130,6 +130,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 ### Deliverability & Testing Tools
 
 * [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
+* [MailForge Gmail 102KB Checker](https://mailforge-bjv.pages.dev/gmail-102kb-clipping-checker) - Client-side HTML email byte meter for Gmail's 102 KB clipping limit, with Outlook Flexbox/Grid checks and dark-mode preview. Free browser tools, paid template pack. Built by the submitter.
 * [Mailtrap](https://mailtrap.io) - Email API and SMTP for transactional and bulk email, with dedicated IPs, automated IP warm-up and reputation alerts, plus Email Sandbox to test emails before they reach real recipients.
 * [Emailens](https://emailens.dev) - Lints HTML email against 21 clients (Outlook Classic, Gmail, Apple Mail and more) with per-client CSS support, dark mode simulation and copy-paste fixes. Free tier, plus a CLI, GitHub Action and MCP server.
 * [Mailwarm](https://mailwarm.com) - Don't land in spam anymore
