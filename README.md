@@ -324,6 +324,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [Better Emails With Data-Driven Marketing: A Beginner’s Guide](https://web.archive.org/web/20260419015852/https://www.tye.io/en/blog/data-driven-email-marketing/) (archived) 
 - [How to Get Started with Data-Driven Email Marketing](https://clevertap.com/blog/get-started-with-data-driven-email-marketing/) 
 - [Cold Email Italy Observatory](https://github.com/arnold222a/osservatorio-cold-email-italia) - Open dataset of 723 Italian B2B cold email campaigns (3.7M emails) with reply-rate benchmarks by industry, CC BY 4.0
+- [Tech Stack Switching Report](https://realdatahq.com/reports/tech-stack-switching) - Which email and marketing tools sites added or dropped in monthly HTTP Archive crawls of 445,634 domains, Dec 2025 to Nov 2026 (3,245 sites dropped Mailchimp, 988 added it). Built by the submitter; report readable without an account, site lists paid.
 
 Order is :
 
