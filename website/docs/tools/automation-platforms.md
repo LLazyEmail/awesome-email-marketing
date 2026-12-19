@@ -71,6 +71,7 @@ Filter on [Explore → automation](/explore?tag=automation), [esp](/explore?tag=
 - [MimikFlow](https://mimikflow.com) — AI SDR for B2B outbound: finds hot leads from buying signals, post engagers and profile visitors, finds and verifies their work emails (France and US), sends a first email and follow-ups alongside LinkedIn and WhatsApp, and an AI setter books the meetings. Paid, 14-day free trial. Built by the submitter.
 - [Send MCP](https://send-mcp.com) — cold email infrastructure for Claude: buy sending domains and mailboxes, then let Claude send emails you approve, answer replies and suppress opt-outs over MCP. $3 per mailbox per month. Built by the submitter.
 - [Bulko](https://bulko.io) — Pay-as-you-go SMTP relay and cold email campaign platform with a REST API and MCP server; one-time packages from $5 for 5,000 emails, B2B outreach allowed under its acceptable use policy. Built by the submitter.
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP + OAuth), and automate LinkedIn and email outbound with optional user approval.
 
 ## Comparisons
 
