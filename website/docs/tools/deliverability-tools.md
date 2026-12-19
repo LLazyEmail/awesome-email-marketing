@@ -100,6 +100,7 @@ Browse with tags on [Explore](/explore).
 - [GlockApps](https://glockapps.com/) - Inbox placement and deliverability testing for campaigns.
 - [Litmus](https://www.litmus.com/) - Email testing, preview, and analytics across clients and devices.
 - [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
+- [SPF, DKIM & DMARC Checker](https://qordjr2037-ctrl.github.io/b2b-free-tools/spf-dkim-dmarc-checker/) - Free, no-signup browser checker that recursively counts nested SPF DNS lookups against the RFC 7208 10-lookup limit, checks DKIM selectors and DMARC policy, and includes lookup-cost tables for 15 email providers. Built by the submitter.
 - [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 
 ## Related
