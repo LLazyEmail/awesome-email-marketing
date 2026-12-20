@@ -326,6 +326,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [Better Emails With Data-Driven Marketing: A Beginner’s Guide](https://web.archive.org/web/20260419015852/https://www.tye.io/en/blog/data-driven-email-marketing/) (archived) 
 - [How to Get Started with Data-Driven Email Marketing](https://clevertap.com/blog/get-started-with-data-driven-email-marketing/) 
 - [Cold Email Italy Observatory](https://github.com/arnold222a/osservatorio-cold-email-italia) - Open dataset of 723 Italian B2B cold email campaigns (3.7M emails) with reply-rate benchmarks by industry, CC BY 4.0
+- [Email Marketing Pricing Data](https://github.com/saasstackreview/email-marketing-pricing-data) — Open CSV/JSON dataset of published pricing for 14 email marketing tools plus 2 adjacent all-in-one platforms, with verification status, check date, official source URL and price-change history on every row (CC BY 4.0, monitored twice a week). Built by the submitter.
 
 Order is :
 
