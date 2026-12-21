@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add open email marketing pricing dataset (CC BY 4.0) (supersedes #539)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/555",
+    "items": [
+      "Merged pull request #555",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/555"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Swift Outbox and its free email verifier (supersedes #553)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/554",
     "items": [
