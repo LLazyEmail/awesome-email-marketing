@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Sendaro to Email Service Providers",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/528",
+    "items": [
+      "Merged pull request #528",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/528"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Cotton for Email Marketers to Tools for effective work with emails",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/526",
     "items": [
