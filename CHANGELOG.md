@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add SeeReal to Deliverability & Testing Tools (supersedes #530) ([#546](https://github.com/LLazyEmail/awesome-email-marketing/pull/546))
 - Add Tech Stack Switching Report to Data Driven Email Marketing (supersedes #534) ([#545](https://github.com/LLazyEmail/awesome-email-marketing/pull/545))
 - Add Email Validator to Deliverability & Testing Tools (supersedes #535) ([#544](https://github.com/LLazyEmail/awesome-email-marketing/pull/544))
 - Add MailPreflight to Deliverability & Testing Tools (supersedes #516) ([#543](https://github.com/LLazyEmail/awesome-email-marketing/pull/543))
