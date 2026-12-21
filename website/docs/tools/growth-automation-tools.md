@@ -54,6 +54,7 @@ Filter on [Explore → automation](/explore?tag=automation).
 - [Iterable](https://iterable.com/) - Cross-channel marketing platform for email, push, SMS, and journeys.
 - [Keap](https://keap.com) - the all-in-one sales and marketing automation platform designed to help you grow
 - [Loops](https://loops.so/) - Email platform for SaaS, with marketing and transactional sending.
+- [Noetio email marketing tools](https://noetio.com/ai-marketing-tools/email-marketing) - AI email marketing tools compared, with price and free plan from each vendor's own site, sources and check dates. Free to use. Built by the submitter.
 - [Palabra](https://web.archive.org/web/20210118035739/https://palabra.io/) (archived) - Automate your product-led growth
 - [UnderSend](https://undersend.com) - Create and send personalized marketing campaing to your users based on their activities and properties. It`s ideal for SAAS
 
