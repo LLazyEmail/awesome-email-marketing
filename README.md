@@ -177,6 +177,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
 * [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 * [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
+* [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Paste raw email headers to see the Received hops in order with delays and IP addresses, plus any SPF, DKIM and DMARC results the receiver recorded; parsed in the browser, free, no signup. Built by the submitter.
 
 ### Growth & Automation Tools
 
