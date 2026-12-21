@@ -179,6 +179,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [GlockApps](https://glockapps.com/) - Inbox placement and deliverability testing for campaigns.
 * [Litmus](https://www.litmus.com/) - Email testing, preview, and analytics across clients and devices.
 * [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
+* [NewsletterSoft Spam Test](https://www.newslettersoft.com/herramientas/test-de-spam/) - Send a campaign to a single-use address and get its SpamAssassin and rspamd scores plus SPF, DKIM, DMARC, BIMI, DNS, blocklist, content and header checks, with a 0-100 score and what to fix first. Free, no-signup, 2 tests/day (UI and report in Spanish). Built by the submitter.
 * [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 * [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
 * [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Paste raw email headers to see the Received hops in order with delays and IP addresses, plus any SPF, DKIM and DMARC results the receiver recorded; parsed in the browser, free, no signup. Built by the submitter.
