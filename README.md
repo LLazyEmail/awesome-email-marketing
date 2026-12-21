@@ -141,6 +141,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Email Forgery Check](https://stephen-psaradellis.github.io/demos/email-forgery-check.html) - Free, no-signup check of whether anyone can send mail as your domain: reads SPF, DMARC, common DKIM selectors and MX from public DNS in your browser and explains each gap in plain words. MIT, open source. ([source](https://github.com/Stephen-Psaradellis/email-forgery-check))
 * [SPF, DKIM and DMARC alignment lesson](https://artigram.cafeboon.com/p/wpjtfzc) - Free, no-signup explorable lesson: flip the envelope sender, the DKIM signing domain and the alignment mode, guess six cases and break the SPF 10-lookup limit. Runs in the browser. Posted on ArtiGram, which I built.
 * [oneclick-check](https://github.com/dimonch-byte/oneclick-check) - Free, offline check of one sent message's raw headers for RFC 8058 one-click unsubscribe (Gmail/Yahoo bulk sender rule): https List-Unsubscribe, List-Unsubscribe-Post, and DKIM h= coverage. Stdlib Python, MIT.
+* [ClearMyInbox List-Unsubscribe Checker](https://www.clearmyinbox.ai/tools/list-unsubscribe-checker) - Free, no-signup check of one message's raw headers for RFC 8058 one-click unsubscribe (Gmail/Yahoo bulk sender rule): https and mailto targets, List-Unsubscribe-Post, and DKIM presence. Runs in the browser; nothing is uploaded. Built by the submitter.
 * [Email List Cleaner](https://apify.com/tidytools/bulk-email-validator) - Bulk list cleaning before a send: syntax, MX, disposable, role and free-provider checks with typo suggestions; no SMTP probing. Pay per use ($0.50 per 1,000 addresses).
 * [MAILALO Clean guide](https://mailalo.com/docs/clean) - Review a mailing list from CSV or TXT, get a quote for unique addresses and export classifications with reasons.
 * [MailVeri](https://mailveri.com) - Bulk and real-time email verification API and MCP server: SMTP, catch-all, disposable and role detection; pay-as-you-go credits that never expire, 1,000 free.
@@ -177,6 +178,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
 * [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 * [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
+* [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Paste raw email headers to see the Received hops in order with delays and IP addresses, plus any SPF, DKIM and DMARC results the receiver recorded; parsed in the browser, free, no signup. Built by the submitter.
 
 * [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
 
@@ -558,6 +560,7 @@ Resources for building HTML emails — tutorials, templates, and coding referenc
 - [Benchmark Email Marketing Templates](https://www.benchmarkemail.com/email-templates/)
 - [1210+ Free HTML Professional Email Templates](https://beefree.io/templates/)
 - [Groundmail Email Templates](https://github.com/Groundmail/email-templates) - 12 free, MIT-licensed transactional email templates (auth, account, billing) in React Email, MJML, HTML and plain text, with dark mode.
+- [Free Email Templates to Try](https://llazyemail.github.io/free-email-templates-to-try/) — Browsable gallery of free HTML email templates with preview links, file sizes and Gmail clipping flags; made by the LLazyEmail maintainers.
 
 ##### Visual builders
 
@@ -648,6 +651,7 @@ Showcase projects (compilers like Inky/Premailer live under Frameworks above).
 * [React multi email](https://github.com/jsdevkr/react-multi-email)
 * [Generating Emails with React](https://github.com/lang-ai/react-emails)
 * [React Confirm Email](https://github.com/funador/react-confirm-email)
+* [Express Email OTP Login](https://github.com/manishgupta412/express-email-otp-login)
 
 ## Miscellaneous
 
