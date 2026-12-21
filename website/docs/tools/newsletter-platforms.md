@@ -54,4 +54,10 @@ Curated newsletter and creator email platforms for writers, publishers, and audi
 - [TinyLetter](https://tinyletter.com) - Email for people with something to say
 - [Upscribe](https://upscribe.net) - Upscribe Newsletter Creator: Email Capture Sign Up Forms, Marketing & Sequences Tool. No more battling with your email newsletter tool…
 
+- [Kit](https://kit.com) - Creator-focused email and automation platform (formerly ConvertKit), free up to 10,000 subscribers.
+- [Buttondown](https://buttondown.com) - Simple Markdown-based newsletter tool with a strong developer focus and API.
+- [beehiiv](https://www.beehiiv.com) - Growth-oriented newsletter platform with monetization, referral tools, and analytics.
+- [Revue](https://getrevue.co) - (Archived) Twitter-owned newsletter tool focused on writers and publishers.
+- [Ghost](https://ghost.org) - Open-source publishing platform with built-in newsletters, memberships, and paid subscriptions.
+
 Browse with tags on [Explore → newsletter](/explore?tag=newsletter) or [esp](/explore?tag=esp).
