@@ -250,6 +250,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 - [Encharge](https://encharge.io/)
 - [Newsletter2go](https://docs.newsletter2go.com/)
 - [Signal by StackEnhance](https://chromewebstore.google.com/detail/mpfjcjihiidnighpfhmpoodigeedehkk) - Free Chrome extension: on any online store, see when it last sent a marketing email, how often it sends and its latest subject lines; covers 1,000+ stores, mostly in the Nordics and Germany.
+- [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 ## Automation Email Marketing platform
 
