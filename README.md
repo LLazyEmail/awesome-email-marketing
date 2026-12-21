@@ -151,6 +151,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [MailVeri](https://mailveri.com) - Bulk and real-time email verification API and MCP server: SMTP, catch-all, disposable and role detection; pay-as-you-go credits that never expire, 1,000 free.
 * [BounceLayer](https://bouncelayer.com) - Email verification with an SMTP mailbox check, catch-all and disposable detection, and a plain-English reason for every result. Web app, REST API and MCP server; 300 free checks a month, unknown results not charged.
 * [VerifyFlow](https://veriflowb2b.com) - Email verification for cold email teams: SMTP checks where the mail server allows them and MX, SPF and DMARC checks, sorted into SAFE, CATCH-ALL, UNKNOWN or DEAD. 500 free credits; one-time credit packs, unknown results not charged. Built by the submitter.
+* [Swift Outbox Email Verifier](https://swiftoutbox.com/tools/email-verifier) - Free, no-signup check of one email address: format, domain and mail server, then a live mailbox check with no message sent; returns Valid, Risky, Invalid or Unknown with the reason. Built by the submitter.
 * [SeeReal](https://seereal.email) - Checks signup emails at the form, before they reach your list: throwaway temp-mail inboxes (including brand-new domains no blocklist has yet), dead domains, typos like gmial.com and AI agent inboxes. REST API and WordPress, Supabase and Better Auth plugins; free beta key with 1,000 checks. Built by the submitter.
 * [SolidPing](https://www.solidping.io) - Uptime monitoring with DNSBL blocklist checks (Spamhaus, SpamCop and others), SMTP, IMAP and POP3 checks, and a passive inbox check that alerts when a periodic email stops arriving. Open source (AGPL-3.0), self-hosted or hosted with a free tier.
 
@@ -290,6 +291,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [Bulko](https://bulko.io) - Pay-as-you-go SMTP relay and cold email campaign platform with a REST API and MCP server; one-time packages from $5 for 5,000 emails, B2B outreach allowed under its acceptable use policy. Built by the submitter.
 - [FirstSales](https://firstsales.io) - AI SDR for cold email: finds and verifies leads, drafts each email for review, sends from unlimited warmed mailboxes and follows up. Paid, from $29/month. Built by the submitter.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP + OAuth), and automate LinkedIn and email outbound with optional user approval.
+- [Swift Outbox](https://swiftoutbox.com) - AI cold email software: reads each lead's website, writes one email per lead for you to review, and sends from your own mailboxes with free mailbox warm-up. Free plan; paid from $37/month. Built by the submitter.
 
 
 ## Tools for effective work with emails
