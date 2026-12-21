@@ -47,4 +47,10 @@ Drag-and-drop email builders and template tools for designing marketing and news
 - [Stripo](https://stripo.email) - Drag-n-drop and HTML email builder with 1,690+ responsive templates
 - [Topol](https://topol.io/) - Drag-and-drop email editor and template builder.
 
+- [Unlayer](https://unlayer.com) - Embeddable drag-and-drop email editor used by many platforms.
+- [Chamaileon](https://chamaileon.io) - Collaborative email template builder with strong design features.
+- [Mailchimp Email Builder](https://mailchimp.com) - Built-in drag-and-drop editor inside Mailchimp.
+- [Canva Email](https://www.canva.com) - Design tool with email template export capabilities.
+- [Beefree](https://beefree.io) - (also listed as BEE) popular embeddable email builder.
+
 Browse with tags on [Explore](/explore).
