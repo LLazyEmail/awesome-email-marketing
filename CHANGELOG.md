@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add BestIPHider Email Header Analyzer to Deliverability & Testing Tools ([#513](https://github.com/LLazyEmail/awesome-email-marketing/pull/513))
 - Add Free Email Templates to Try gallery ([#510](https://github.com/LLazyEmail/awesome-email-marketing/pull/510))
 - Add Express Email OTP Login to Cool projects ([#329](https://github.com/LLazyEmail/awesome-email-marketing/pull/329))
 - Add Lead Scorer to automation and CRM tools (supersedes #512) ([#515](https://github.com/LLazyEmail/awesome-email-marketing/pull/515))
