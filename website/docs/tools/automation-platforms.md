@@ -79,6 +79,12 @@ Filter on [Explore → automation](/explore?tag=automation), [esp](/explore?tag=
 
 - [Email Marketing Platform Comparison](https://gaugepick.com/email-marketing/comparison/) - independent feature, deliverability and pricing comparison of Mailchimp, Brevo, Klaviyo, ActiveCampaign, Constant Contact and GetResponse
 
+- [Customer.io](https://customer.io) - Behavioral messaging and automation platform for product-led teams.
+- [Braze](https://www.braze.com) - Customer engagement platform for mobile and web with strong email capabilities.
+- [Iterable](https://iterable.com) - Cross-channel marketing automation platform.
+- [Marketo](https://business.adobe.com/products/marketo/adobe-marketo.html) - Enterprise marketing automation (Adobe).
+- [Pardot](https://www.salesforce.com/products/marketing-cloud/marketing-automation/) - B2B marketing automation from Salesforce.
+
 ## Related
 
 - [Growth & Automation Tools](./growth-automation-tools)
