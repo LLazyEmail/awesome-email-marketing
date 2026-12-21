@@ -120,6 +120,12 @@ const SOURCES = [
     baseTags: ['ai', 'content'],
   },
   {
+    file: 'tools/ai-agents-email.md',
+    section: 'tools',
+    page: '/docs/tools/ai-agents-email',
+    baseTags: ['ai', 'agents', 'mcp'],
+  },
+  {
     file: 'tools/inbox-placement-testing.md',
     section: 'tools',
     page: '/docs/tools/inbox-placement-testing',
