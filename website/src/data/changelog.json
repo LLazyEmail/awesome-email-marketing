@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Free Email Templates to Try gallery",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/510",
+    "items": [
+      "Merged pull request #510",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/510"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Express Email OTP Login to Cool projects",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/329",
     "items": [
