@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add ClearMyInbox List-Unsubscribe Checker to Deliverability & Testing Tools ([#514](https://github.com/LLazyEmail/awesome-email-marketing/pull/514))
 - Add BestIPHider Email Header Analyzer to Deliverability & Testing Tools ([#513](https://github.com/LLazyEmail/awesome-email-marketing/pull/513))
 - Add Free Email Templates to Try gallery ([#510](https://github.com/LLazyEmail/awesome-email-marketing/pull/510))
 - Add Express Email OTP Login to Cool projects ([#329](https://github.com/LLazyEmail/awesome-email-marketing/pull/329))

@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add ClearMyInbox List-Unsubscribe Checker to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/514",
+    "items": [
+      "Merged pull request #514",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/514"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add BestIPHider Email Header Analyzer to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/513",
     "items": [
