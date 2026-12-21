@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add VerifyFlow to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/520",
+    "items": [
+      "Merged pull request #520",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/520"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add csv-import-preflight to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/519",
     "items": [
