@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "chore: bump documentation-actions from @v2 to @v2.20.1",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/549",
+    "items": [
+      "Merged pull request #549",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/549"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Sendly to Email Service Providers",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/533",
     "items": [

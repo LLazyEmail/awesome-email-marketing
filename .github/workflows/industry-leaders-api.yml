@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   industry-leaders-api:
-    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-catalog-api.yml@v2
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-catalog-api.yml@v2.20.1
     with:
       working-directory: website
       node-version: '20'
