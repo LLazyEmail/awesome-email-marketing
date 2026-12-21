@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add MailPreflight to Deliverability & Testing Tools (supersedes #516) ([#543](https://github.com/LLazyEmail/awesome-email-marketing/pull/543))
 - chore(deps): bump the npm-minor-patch group across 1 directory with 3 updates ([#540](https://github.com/LLazyEmail/awesome-email-marketing/pull/540))
 - Add FirstSales to Delivery, outbound & infrastructure-owned ([#536](https://github.com/LLazyEmail/awesome-email-marketing/pull/536))
 - chore: bump documentation-actions from @v2 to @v2.20.1 ([#549](https://github.com/LLazyEmail/awesome-email-marketing/pull/549))
