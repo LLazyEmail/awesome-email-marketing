@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Bulk Email Validator to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/532",
+    "items": [
+      "Merged pull request #532",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/532"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Sendaro to Email Service Providers",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/528",
     "items": [

@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Bulk Email Validator to Deliverability & Testing Tools ([#532](https://github.com/LLazyEmail/awesome-email-marketing/pull/532))
 - Add Sendaro to Email Service Providers ([#528](https://github.com/LLazyEmail/awesome-email-marketing/pull/528))
 - Add Cotton for Email Marketers to Tools for effective work with emails ([#526](https://github.com/LLazyEmail/awesome-email-marketing/pull/526))
 - Add NewsletterSoft Spam Test to Deliverability & Testing Tools ([#525](https://github.com/LLazyEmail/awesome-email-marketing/pull/525))
