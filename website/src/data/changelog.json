@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add NewsletterSoft Spam Test to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/525",
+    "items": [
+      "Merged pull request #525",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/525"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Noetio email marketing tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/524",
     "items": [
