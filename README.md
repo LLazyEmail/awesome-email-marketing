@@ -182,6 +182,8 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
 * [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Paste raw email headers to see the Received hops in order with delays and IP addresses, plus any SPF, DKIM and DMARC results the receiver recorded; parsed in the browser, free, no signup. Built by the submitter.
 
+* [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
+
 ### Growth & Automation Tools
 
 * [ActiveCampaign](https://activecampaign.com) - Drive growth with customer experience automation
