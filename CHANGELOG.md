@@ -8,6 +8,18 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Sendly to Email Service Providers ([#533](https://github.com/LLazyEmail/awesome-email-marketing/pull/533))
+- Add Bulk Email Validator to Deliverability & Testing Tools ([#532](https://github.com/LLazyEmail/awesome-email-marketing/pull/532))
+- Add Sendaro to Email Service Providers ([#528](https://github.com/LLazyEmail/awesome-email-marketing/pull/528))
+- Add Cotton for Email Marketers to Tools for effective work with emails ([#526](https://github.com/LLazyEmail/awesome-email-marketing/pull/526))
+- Add NewsletterSoft Spam Test to Deliverability & Testing Tools ([#525](https://github.com/LLazyEmail/awesome-email-marketing/pull/525))
+- Add Noetio email marketing tools ([#524](https://github.com/LLazyEmail/awesome-email-marketing/pull/524))
+- Add Lead Generation Agency Email Readiness Index to Data Driven Email Marketing ([#523](https://github.com/LLazyEmail/awesome-email-marketing/pull/523))
+- Update Email Validation price to current pricing ([#521](https://github.com/LLazyEmail/awesome-email-marketing/pull/521))
+- Add VerifyFlow to Deliverability & Testing Tools ([#520](https://github.com/LLazyEmail/awesome-email-marketing/pull/520))
+- Add csv-import-preflight to Deliverability & Testing Tools ([#519](https://github.com/LLazyEmail/awesome-email-marketing/pull/519))
+- Add secu.tools Mail Auth to Deliverability & Testing Tools ([#518](https://github.com/LLazyEmail/awesome-email-marketing/pull/518))
+- Add Dmarcor to Deliverability & Testing Tools ([#517](https://github.com/LLazyEmail/awesome-email-marketing/pull/517))
 - docs: sync Express Email OTP Login into Cool Projects (from #329) ([#541](https://github.com/LLazyEmail/awesome-email-marketing/pull/541))
 - Add ClearMyInbox List-Unsubscribe Checker to Deliverability & Testing Tools ([#514](https://github.com/LLazyEmail/awesome-email-marketing/pull/514))
 - Add BestIPHider Email Header Analyzer to Deliverability & Testing Tools ([#513](https://github.com/LLazyEmail/awesome-email-marketing/pull/513))

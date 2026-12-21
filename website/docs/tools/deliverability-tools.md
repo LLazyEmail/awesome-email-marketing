@@ -44,20 +44,25 @@ Browse with tags on [Explore](/explore).
 - [Bulk Email Verifier](https://apify.com/wintersworks/bulk-email-verifier-dns) - Clean a list before sending: syntax, MX lookup, disposable/role/typo flags and a 0-100 score, DNS only (no SMTP pings). $0.70 per 1,000 emails.
 - [Email Verifier & Validator](https://apify.com/pennydata/bulk-email-validator-no-smtp) - Bulk list check: syntax, DNS/MX, disposable, role and free-provider flags; no SMTP probing. Pay per event on Apify: $0.0008 per email ($0.80 per 1,000).
 - [Email List Cleaner](https://apify.com/tidytools/bulk-email-validator) - Bulk list cleaning before a send: syntax, MX, disposable, role and free-provider checks with typo suggestions; no SMTP probing. Pay per use ($0.50 per 1,000 addresses).
+- [Bulk Email Validator](https://apify.com/rel8ble/email-validator) - Pre-send list check: syntax, MX, SPF and DMARC lookups, disposable, role-account and typo flags with a 0-100 score and reason codes; DNS only, no SMTP mailbox check. Pay per use ($0.30 per 1,000 emails), unknown results not charged. Built by the submitter.
 - [MAILALO Clean guide](https://mailalo.com/docs/clean) - Review a mailing list from CSV or TXT, get a quote for unique addresses and export classifications with reasons.
 - [MailVeri](https://mailveri.com) - Bulk and real-time email verification API and MCP server: SMTP, catch-all, disposable and role detection; pay-as-you-go credits that never expire, 1,000 free.
 - [BounceLayer](https://bouncelayer.com) - Email verification with an SMTP mailbox check, catch-all and disposable detection, and a plain-English reason for every result. Web app, REST API and MCP server; 300 free checks a month, unknown results not charged.
+- [VerifyFlow](https://veriflowb2b.com) - Email verification for cold email teams: SMTP checks where the mail server allows them and MX, SPF and DMARC checks, sorted into SAFE, CATCH-ALL, UNKNOWN or DEAD. 500 free credits; one-time credit packs, unknown results not charged. Built by the submitter.
 - [SimpleVerifier](https://simpleverifier.com) - Email list verification with a live SMTP mailbox check: each address comes back valid, risky or invalid with a reason, and catch-all or unconfirmed mailboxes stay risky. Free checks to start, then monthly plans; API and MCP server on paid plans.
-- [Email Validation](https://email-validation.org/) - Validate email addresses in bulk or via API/MCP, pay-as-you-go from $35/10k credits, up to 500 free credits.
+- [Email Validation](https://email-validation.org/) - Validate email addresses in bulk or via API/MCP, one-time packs from $22 for 10,000 credits, up to 500 free credits.
 - [APIVerve](https://apiverve.com/) - Email validation and sender-authentication APIs: address validation (format, MX, disposable, role and free-provider flags), a disposable email checker, MX lookup, and SPF, DKIM, DMARC and BIMI record validators. Free plan of 200 credits a month, no card required.
 - [CheckMail1](https://checkmail1.com) - Email verification API for bulk list cleaning, with disposable, role-based and catch-all detection. REST API and CSV upload; 100 free credits, pay-as-you-go from $5 per 1,000 checks.
 - [LeadSets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents: find work emails and verify them (verified, catch-all, unknown, invalid) over REST or MCP. Free 1,000 records, no card.
+
+- [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
 
 ## Auth, DNS & monitoring
 
 - [Broadcast DMARC Testing Tool](https://sendbroadcast.net/tools/free-dmarc-testing-tool) - Free, no-signup check of a domain's SPF, DKIM and DMARC in one lookup, with plain-English fixes. Built by the submitter.
 - [BuyerNova Free Email Deliverability Tools](https://buyernova.com/tools) - Free, no-signup browser tools for checking domain MX, SPF, DKIM and DMARC records, generating SPF/DMARC TXT records, and reviewing B2B email copy before sending. Built by the submitter.
 - [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
+- [Dmarcor](https://dmarcor.com) - DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards. Paid, from $19/month, 30-day free trial. Built by the submitter.
 - [DMARC Record Generator](https://bestlatestapps.com/tools/dmarc-record-generator/) - Builds a DMARC TXT record for the _dmarc host from a policy and a report address, then checks the DMARC record the domain publishes today through public DNS. Free, no sign-up; built by the submitter, and the site shows ads.
 - [Email Forgery Check](https://stephen-psaradellis.github.io/demos/email-forgery-check.html) - Free, no-signup check of whether anyone can send mail as your domain: reads SPF, DMARC, common DKIM selectors and MX from public DNS in your browser and explains each gap in plain words. MIT, open source. ([source](https://github.com/Stephen-Psaradellis/email-forgery-check))
 - [SPF, DKIM and DMARC alignment lesson](https://artigram.cafeboon.com/p/wpjtfzc) - Free, no-signup explorable lesson: flip the envelope sender, the DKIM signing domain and the alignment mode, guess six cases and break the SPF 10-lookup limit. Runs in the browser. Posted on ArtiGram, which I built.
@@ -77,6 +82,7 @@ Browse with tags on [Explore](/explore).
 - [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Paste raw email headers to see the Received hops in order with delays and IP addresses, plus any SPF, DKIM and DMARC results the receiver recorded; parsed in the browser, free, no signup. Built by the submitter.
 - [12happy MX Lookup](https://www.12hpy.com/tools/mx-lookup) - Free, no-signup lookup of a domain's MX records and their priority, from its own nameservers and from Google, Cloudflare and Quad9 in three locations. Built by the submitter.
 - [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
+- [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
 
 ## Testing, warmup & delivery
 
@@ -103,6 +109,7 @@ Browse with tags on [Explore](/explore).
 - [GlockApps](https://glockapps.com/) - Inbox placement and deliverability testing for campaigns.
 - [Litmus](https://www.litmus.com/) - Email testing, preview, and analytics across clients and devices.
 - [Mail-tester](https://www.mail-tester.com/) - Score a test email for spam issues before you send.
+- [NewsletterSoft Spam Test](https://www.newslettersoft.com/herramientas/test-de-spam/) - Send a campaign to a single-use address and get its SpamAssassin and rspamd scores plus SPF, DKIM, DMARC, BIMI, DNS, blocklist, content and header checks, with a 0-100 score and what to fix first. Free, no-signup, 2 tests/day (UI and report in Spanish). Built by the submitter.
 - [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 
 ## Related

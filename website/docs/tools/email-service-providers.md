@@ -50,7 +50,9 @@ All-in-one email service providers for campaigns, lists, analytics, and everyday
 - [Moosend](https://moosend.com/) - Email marketing and automation platform for campaigns and journeys.
 - [Nitrosend](https://nitrosend.com) - Create branded campaigns, automated flows, and transactional email from the dashboard or through MCP, CLI, and API
 - [Sendinblue](https://sendinblue.com) - is the only all-in-one digital marketing platform empowering B2B and B2C businesses, ecommerce sellers and agencies to build customer relationships through end to end digital marketing campaigns, transactional messaging, and marketing automation.
+- [Sendly](https://sendly.now) - Email API for developers: transactional email, campaigns and automation workflows through one REST API, with SDKs and an MCP server, on AWS SES. Free plan: 5,000 emails/month. Built by the submitter.
 - [SendPulse](https://sendpulse.com) - is a cloud-based marketing solution that allows users to manage email, text messaging and push notifications through a single platform
+- [Sendaro](https://sendaro.email) - Transactional email API with a Node.js/TypeScript SDK, signed webhooks, idempotency keys and scheduled sending. Pro plan: $17/month for 50,000 emails. Built by the submitter.
 - [SendX](https://sendx.io) - makes it easy to be a responsible email marketer
 - [Transmitly](https://transmitly.io) - Transactional email API and SMTP relay with inbound inboxes, MCP support, and delivery states. Free plan: 6,000 emails/month, 200/day, 3 domains. Built by the submitter.
 
