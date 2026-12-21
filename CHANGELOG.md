@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- chore: bump documentation-actions from @v2 to @v2.20.1 ([#549](https://github.com/LLazyEmail/awesome-email-marketing/pull/549))
 - Add Sendly to Email Service Providers ([#533](https://github.com/LLazyEmail/awesome-email-marketing/pull/533))
 - Add Bulk Email Validator to Deliverability & Testing Tools ([#532](https://github.com/LLazyEmail/awesome-email-marketing/pull/532))
 - Add Sendaro to Email Service Providers ([#528](https://github.com/LLazyEmail/awesome-email-marketing/pull/528))
