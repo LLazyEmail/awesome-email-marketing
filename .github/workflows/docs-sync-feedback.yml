@@ -26,7 +26,7 @@ permissions:
 
 jobs:
   feedback:
-    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-sync-feedback.yml@v2
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-sync-feedback.yml@v2.20.1
     with:
       # Same setting as readme-docs-sync-check.yml, so both agree on "in sync".
       pass-if-links-in-docs: true
