@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Sendly to Email Service Providers",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/533",
+    "items": [
+      "Merged pull request #533",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/533"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Bulk Email Validator to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/532",
     "items": [
