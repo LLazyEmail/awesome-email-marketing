@@ -40,3 +40,9 @@ seo:
 - [Encharge](https://encharge.io/)
 - [Newsletter2go](https://docs.newsletter2go.com/)
 - [Signal by StackEnhance](https://chromewebstore.google.com/detail/mpfjcjihiidnighpfhmpoodigeedehkk) - Free Chrome extension: on any online store, see when it last sent a marketing email, how often it sends and its latest subject lines; covers 1,000+ stores, mostly in the Nordics and Germany.
+
+- [Omnisend](https://www.omnisend.com) - Ecommerce email and SMS automation with product recommendations and flows.
+- [Drip](https://www.drip.com) - Ecommerce-focused email marketing and automation.
+- [Attentive](https://www.attentive.com) - SMS and email marketing platform popular with ecommerce brands.
+- [Postscript](https://postscript.io) - SMS marketing for Shopify and ecommerce.
+- [Yotpo](https://www.yotpo.com) - Reviews, loyalty, and email marketing tools for ecommerce.
