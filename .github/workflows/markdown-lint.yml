@@ -18,7 +18,7 @@ on:
 
 jobs:
   markdownlint:
-    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-markdownlint.yml@v2
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-markdownlint.yml@v2.20.1
     with:
       globs: |
         README.md
