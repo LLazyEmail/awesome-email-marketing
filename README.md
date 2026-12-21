@@ -131,6 +131,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 
 * [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
 - [Dmarcor](https://dmarcor.com) - DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards. Paid, from $19/month, 30-day free trial. Built by the submitter.
+* [MailForge Gmail 102KB Checker](https://mailforge-bjv.pages.dev/gmail-102kb-clipping-checker) - Client-side HTML email byte meter for Gmail's 102 KB clipping limit, with Outlook Flexbox/Grid checks and dark-mode preview. Free browser tools, paid template pack. Built by the submitter.
 * [Mailtrap](https://mailtrap.io) - Email API and SMTP for transactional and bulk email, with dedicated IPs, automated IP warm-up and reputation alerts, plus Email Sandbox to test emails before they reach real recipients.
 * [Emailens](https://emailens.dev) - Lints HTML email against 21 clients (Outlook Classic, Gmail, Apple Mail and more) with per-client CSS support, dark mode simulation and copy-paste fixes. Free tier, plus a CLI, GitHub Action and MCP server.
 * [Mailwarm](https://mailwarm.com) - Don't land in spam anymore
@@ -145,10 +146,12 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [ClearMyInbox List-Unsubscribe Checker](https://www.clearmyinbox.ai/tools/list-unsubscribe-checker) - Free, no-signup check of one message's raw headers for RFC 8058 one-click unsubscribe (Gmail/Yahoo bulk sender rule): https and mailto targets, List-Unsubscribe-Post, and DKIM presence. Runs in the browser; nothing is uploaded. Built by the submitter.
 * [Email List Cleaner](https://apify.com/tidytools/bulk-email-validator) - Bulk list cleaning before a send: syntax, MX, disposable, role and free-provider checks with typo suggestions; no SMTP probing. Pay per use ($0.50 per 1,000 addresses).
 * [Bulk Email Validator](https://apify.com/rel8ble/email-validator) - Pre-send list check: syntax, MX, SPF and DMARC lookups, disposable, role-account and typo flags with a 0-100 score and reason codes; DNS only, no SMTP mailbox check. Pay per use ($0.30 per 1,000 emails), unknown results not charged. Built by the submitter.
+* [Email Validator](https://apify.com/datarelay/email-validator) - Clean a list before sending: syntax, domain and MX checks, disposable, role and free-provider flags, typo fixes and a verdict per address; optional SPF/DMARC, no SMTP probing. Pay per use ($0.68 per 1,000 emails on the free Apify plan). Built by the submitter.
 * [MAILALO Clean guide](https://mailalo.com/docs/clean) - Review a mailing list from CSV or TXT, get a quote for unique addresses and export classifications with reasons.
 * [MailVeri](https://mailveri.com) - Bulk and real-time email verification API and MCP server: SMTP, catch-all, disposable and role detection; pay-as-you-go credits that never expire, 1,000 free.
 * [BounceLayer](https://bouncelayer.com) - Email verification with an SMTP mailbox check, catch-all and disposable detection, and a plain-English reason for every result. Web app, REST API and MCP server; 300 free checks a month, unknown results not charged.
 * [VerifyFlow](https://veriflowb2b.com) - Email verification for cold email teams: SMTP checks where the mail server allows them and MX, SPF and DMARC checks, sorted into SAFE, CATCH-ALL, UNKNOWN or DEAD. 500 free credits; one-time credit packs, unknown results not charged. Built by the submitter.
+* [SeeReal](https://seereal.email) - Checks signup emails at the form, before they reach your list: throwaway temp-mail inboxes (including brand-new domains no blocklist has yet), dead domains, typos like gmial.com and AI agent inboxes. REST API and WordPress, Supabase and Better Auth plugins; free beta key with 1,000 checks. Built by the submitter.
 * [SolidPing](https://www.solidping.io) - Uptime monitoring with DNSBL blocklist checks (Spamhaus, SpamCop and others), SMTP, IMAP and POP3 checks, and a passive inbox check that alerts when a periodic email stops arriving. Open source (AGPL-3.0), self-hosted or hosted with a free tier.
 
 * [Pharos Email free tools](https://pharos.email/tools) - Free, no-signup SPF lookup counter (limit of 10), DMARC checker, one-pass domain health check (SPF, DKIM, DMARC, BIMI, MX, reverse DNS) and an SMTP bounce code reference.
@@ -172,6 +175,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Zestify Cold Email Spam Checker](https://zestify7.online/cold-email-spam-checker/) - Free, no-signup client-side grader that checks cold email subjects and body copy against 165+ spam triggers, link counts, and readability. Built by the submitter.
 * [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 * [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
+* [AuthFix](https://authfix.app) - Free, no-signup checker for a domain's SPF, DKIM, DMARC and MX records, with a 0-100 score and plain-English findings, plus a free public JSON API and remote MCP server ([developers](https://authfix.app/developers)). Freemium: optional paid Fix Kit ($59 once) and Watch monitoring ($15/month). Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
@@ -184,6 +188,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 * [MyIPScan Email Header Analyzer](https://myipscan.net/tools/email-header-analyzer) - Paste raw email headers to trace the delivery path, extract originating IPs and review SPF, DKIM and DMARC results; runs in the browser, no signup.
 * [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Paste raw email headers to see the Received hops in order with delays and IP addresses, plus any SPF, DKIM and DMARC results the receiver recorded; parsed in the browser, free, no signup. Built by the submitter.
+* [MailPreflight](https://dijkstralabsact.github.io/mailpreflight/) - Free, no-signup client-side HTML email preflight studio and local MCP server. Runs 117 MIT caniemail rules across Outlook Windows, Gmail, Apple Mail, and Yahoo, pinpoints the exact UTF-8 Gmail 102KB clip line, generates Outlook VML buttons, simulates 3 dark-mode engines, and minifies HTML while preserving MSO conditional blocks. Open source (MIT), 0 bytes uploaded. Built by the submitter.
 
 * [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
 
@@ -283,6 +288,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [MimikFlow](https://mimikflow.com) - AI SDR for B2B outbound: finds hot leads from buying signals, post engagers and profile visitors, finds and verifies their work emails (France and US), sends a first email and follow-ups alongside LinkedIn and WhatsApp, and an AI setter books the meetings. Paid, 14-day free trial. Built by the submitter.
 - [Send MCP](https://send-mcp.com) - cold email infrastructure for Claude: buy sending domains and mailboxes, then let Claude send emails you approve, answer replies and suppress opt-outs over MCP. $3 per mailbox per month. Built by the submitter.
 - [Bulko](https://bulko.io) - Pay-as-you-go SMTP relay and cold email campaign platform with a REST API and MCP server; one-time packages from $5 for 5,000 emails, B2B outreach allowed under its acceptable use policy. Built by the submitter.
+- [FirstSales](https://firstsales.io) - AI SDR for cold email: finds and verifies leads, drafts each email for review, sends from unlimited warmed mailboxes and follows up. Paid, from $29/month. Built by the submitter.
 
 
 ## Tools for effective work with emails
@@ -339,6 +345,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [How to Get Started with Data-Driven Email Marketing](https://clevertap.com/blog/get-started-with-data-driven-email-marketing/) 
 - [Cold Email Italy Observatory](https://github.com/arnold222a/osservatorio-cold-email-italia) - Open dataset of 723 Italian B2B cold email campaigns (3.7M emails) with reply-rate benchmarks by industry, CC BY 4.0
 - [Lead Generation Agency Email Readiness Index](https://github.com/muhalaa/lead-generation-agency-email-readiness-index) - Open dataset of the MX, SPF and DMARC records (DKIM, BIMI and MTA-STS reported) of 348 B2B lead generation and cold email agency domains, read from public DNS on 9 Dec 2026 and graded A to F, with totals by size, country and source and only the agencies graded A or B named, CC BY 4.0. Built by the submitter (ROI Maximizer, itself a lead generation agency).
+- [Tech Stack Switching Report](https://realdatahq.com/reports/tech-stack-switching) - Which email and marketing tools sites added or dropped in monthly HTTP Archive crawls of 445,634 domains, Dec 2025 to Nov 2026 (3,245 sites dropped Mailchimp, 988 added it). Built by the submitter; report readable without an account, site lists paid.
 
 Order is :
 

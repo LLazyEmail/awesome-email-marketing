@@ -8,6 +8,14 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add AuthFix to Deliverability & Testing Tools (supersedes #527) ([#548](https://github.com/LLazyEmail/awesome-email-marketing/pull/548))
+- Add MailForge Gmail 102KB Checker to Deliverability & Testing Tools (supersedes #529) ([#547](https://github.com/LLazyEmail/awesome-email-marketing/pull/547))
+- Add SeeReal to Deliverability & Testing Tools (supersedes #530) ([#546](https://github.com/LLazyEmail/awesome-email-marketing/pull/546))
+- Add Tech Stack Switching Report to Data Driven Email Marketing (supersedes #534) ([#545](https://github.com/LLazyEmail/awesome-email-marketing/pull/545))
+- Add Email Validator to Deliverability & Testing Tools (supersedes #535) ([#544](https://github.com/LLazyEmail/awesome-email-marketing/pull/544))
+- Add MailPreflight to Deliverability & Testing Tools (supersedes #516) ([#543](https://github.com/LLazyEmail/awesome-email-marketing/pull/543))
+- chore(deps): bump the npm-minor-patch group across 1 directory with 3 updates ([#540](https://github.com/LLazyEmail/awesome-email-marketing/pull/540))
+- Add FirstSales to Delivery, outbound & infrastructure-owned ([#536](https://github.com/LLazyEmail/awesome-email-marketing/pull/536))
 - chore: bump documentation-actions from @v2 to @v2.20.1 ([#549](https://github.com/LLazyEmail/awesome-email-marketing/pull/549))
 - Add Sendly to Email Service Providers ([#533](https://github.com/LLazyEmail/awesome-email-marketing/pull/533))
 - Add Bulk Email Validator to Deliverability & Testing Tools ([#532](https://github.com/LLazyEmail/awesome-email-marketing/pull/532))

@@ -1,6 +1,78 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add AuthFix to Deliverability & Testing Tools (supersedes #527)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/548",
+    "items": [
+      "Merged pull request #548",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/548"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Add MailForge Gmail 102KB Checker to Deliverability & Testing Tools (supersedes #529)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/547",
+    "items": [
+      "Merged pull request #547",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/547"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Add SeeReal to Deliverability & Testing Tools (supersedes #530)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/546",
+    "items": [
+      "Merged pull request #546",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/546"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Add Tech Stack Switching Report to Data Driven Email Marketing (supersedes #534)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/545",
+    "items": [
+      "Merged pull request #545",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/545"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Add Email Validator to Deliverability & Testing Tools (supersedes #535)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/544",
+    "items": [
+      "Merged pull request #544",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/544"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Add MailPreflight to Deliverability & Testing Tools (supersedes #516)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/543",
+    "items": [
+      "Merged pull request #543",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/543"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "chore(deps): bump the npm-minor-patch group across 1 directory with 3 updates",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/540",
+    "items": [
+      "Merged pull request #540",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/540"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Add FirstSales to Delivery, outbound & infrastructure-owned",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/536",
+    "items": [
+      "Merged pull request #536",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/536"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "chore: bump documentation-actions from @v2 to @v2.20.1",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/549",
     "items": [
