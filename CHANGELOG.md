@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Express Email OTP Login to Cool projects ([#329](https://github.com/LLazyEmail/awesome-email-marketing/pull/329))
 - Add Lead Scorer to automation and CRM tools (supersedes #512) ([#515](https://github.com/LLazyEmail/awesome-email-marketing/pull/515))
 - Add MCPMails to Automation Email Marketing platform ([#511](https://github.com/LLazyEmail/awesome-email-marketing/pull/511))
 - Update Mailtrap entry in Deliverability & Testing Tools ([#508](https://github.com/LLazyEmail/awesome-email-marketing/pull/508))

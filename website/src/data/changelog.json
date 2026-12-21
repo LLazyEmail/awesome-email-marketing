@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Add Express Email OTP Login to Cool projects",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/329",
+    "items": [
+      "Merged pull request #329",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/329"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "Add Lead Scorer to automation and CRM tools (supersedes #512)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/515",
