@@ -56,4 +56,10 @@ All-in-one email service providers for campaigns, lists, analytics, and everyday
 - [SendX](https://sendx.io) - makes it easy to be a responsible email marketer
 - [Transmitly](https://transmitly.io) - Transactional email API and SMTP relay with inbound inboxes, MCP support, and delivery states. Free plan: 6,000 emails/month, 200/day, 3 domains. Built by the submitter.
 
+- [Brevo](https://www.brevo.com) - All-in-one email, SMS, and marketing automation platform (formerly Sendinblue).
+- [Klaviyo](https://www.klaviyo.com) - Ecommerce-focused email and SMS marketing with strong personalization and analytics.
+- [ActiveCampaign](https://www.activecampaign.com) - Advanced automation, CRM, and email marketing platform.
+- [Omnisend](https://www.omnisend.com) - Ecommerce email and SMS automation with product-driven workflows.
+- [Sender](https://www.sender.net) - Affordable email marketing and automation with a free plan.
+
 Browse with tags on [Explore](/explore).
