@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T16:20:20.716Z",
-  "count": 149,
+  "generatedAt": "2026-12-21T16:25:58.937Z",
+  "count": 150,
   "pages": [
     {
       "id": "api",
@@ -65,6 +65,17 @@
       "path": "start-here.md",
       "url": "/docs/start-here",
       "section": "root",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/ai-agents-email",
+      "title": "AI Agents for Email Marketing",
+      "sidebarLabel": "AI Agents for Email",
+      "description": "AI agents, agent-native email infrastructure, MCP servers, and tools that let AI systems send, receive, and manage email.",
+      "path": "tools/ai-agents-email.md",
+      "url": "/docs/tools/ai-agents-email",
+      "section": "tools",
       "draft": false,
       "unlisted": false
     },
