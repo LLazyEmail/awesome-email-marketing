@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Swift Outbox and its free email verifier (supersedes #553) ([#554](https://github.com/LLazyEmail/awesome-email-marketing/pull/554))
 - Add traxy to Delivery, outbound & infrastructure-owned (supersedes #538) ([#550](https://github.com/LLazyEmail/awesome-email-marketing/pull/550))
 - Add TouchDrop under Email Marketing For eCommerce (supersedes #531) ([#552](https://github.com/LLazyEmail/awesome-email-marketing/pull/552))
 - Add FirstSales to Delivery, outbound & infrastructure-owned (supersedes #536) ([#551](https://github.com/LLazyEmail/awesome-email-marketing/pull/551))

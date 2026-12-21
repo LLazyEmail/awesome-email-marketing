@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Swift Outbox and its free email verifier (supersedes #553)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/554",
+    "items": [
+      "Merged pull request #554",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/554"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add traxy to Delivery, outbound & infrastructure-owned (supersedes #538)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/550",
     "items": [
