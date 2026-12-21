@@ -50,4 +50,10 @@ Related: [Open Source Tools](./open-source-tools).
 - [Sendy](https://sendy.co) - is a self hosted email newsletter application that lets you send trackable emails via Amazon Simple Email Service (SES)
 - [Xem](https://xem.email/) - Open-source email marketing with newsletters, templates, audience lists, and visual automations; supports custom SMTP and managed sending through Amazon SES.
 
+- [Postal](https://github.com/postalserver/postal) - Full open-source mail delivery platform with its own SMTP servers, API, and webhooks.
+- [Mautic](https://www.mautic.org) - Open-source marketing automation platform that can be self-hosted.
+- [Keila](https://www.keila.io) - Open-source newsletter tool with a modern interface.
+- [phpList](https://www.phplist.org) - Long-standing open-source newsletter and email marketing software.
+- [Dittofeed](https://www.dittofeed.com) - Open-source customer engagement / messaging platform (event-triggered).
+
 Browse with tags on [Explore → self-hosted](/explore?tag=self-hosted) or [esp](/explore?tag=esp).
