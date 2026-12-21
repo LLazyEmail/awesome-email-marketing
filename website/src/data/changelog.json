@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add secu.tools Mail Auth to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/518",
+    "items": [
+      "Merged pull request #518",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/518"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Dmarcor to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/517",
     "items": [

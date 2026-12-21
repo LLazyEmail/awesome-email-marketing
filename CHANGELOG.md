@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add secu.tools Mail Auth to Deliverability & Testing Tools ([#518](https://github.com/LLazyEmail/awesome-email-marketing/pull/518))
 - Add Dmarcor to Deliverability & Testing Tools ([#517](https://github.com/LLazyEmail/awesome-email-marketing/pull/517))
 - docs: sync Express Email OTP Login into Cool Projects (from #329) ([#541](https://github.com/LLazyEmail/awesome-email-marketing/pull/541))
 - Add ClearMyInbox List-Unsubscribe Checker to Deliverability & Testing Tools ([#514](https://github.com/LLazyEmail/awesome-email-marketing/pull/514))
