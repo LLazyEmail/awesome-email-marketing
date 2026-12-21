@@ -192,6 +192,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [MailPreflight](https://dijkstralabsact.github.io/mailpreflight/) - Free, no-signup client-side HTML email preflight studio and local MCP server. Runs 117 MIT caniemail rules across Outlook Windows, Gmail, Apple Mail, and Yahoo, pinpoints the exact UTF-8 Gmail 102KB clip line, generates Outlook VML buttons, simulates 3 dark-mode engines, and minifies HTML while preserving MSO conditional blocks. Open source (MIT), 0 bytes uploaded. Built by the submitter.
 
 * [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
+* [mailauth](https://github.com/PabloCirre/mailauth) - Zero-dependency Go CLI and library to audit domain SPF (10-lookup limit), DMARC, DKIM selectors, RFC 8461 MTA-STS, TLS-RPT, BIMI, DNSBL reputation, and RFC 9580 OpenPGP WKD in under a second. MIT, open source. Built by the submitter.
 
 ### Growth & Automation Tools
 
