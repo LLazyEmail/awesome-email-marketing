@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T15:47:34.963Z",
-  "count": 137,
+  "generatedAt": "2026-12-21T16:20:20.716Z",
+  "count": 149,
   "pages": [
     {
       "id": "api",
@@ -69,6 +69,28 @@
       "unlisted": false
     },
     {
+      "id": "tools/ai-email-tools",
+      "title": "AI Email & Content Tools",
+      "sidebarLabel": "AI Email Tools",
+      "description": "AI-powered tools for writing, personalizing, and optimizing email content.",
+      "path": "tools/ai-email-tools.md",
+      "url": "/docs/tools/ai-email-tools",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/analytics-attribution",
+      "title": "Analytics & Attribution",
+      "sidebarLabel": "Analytics & Attribution",
+      "description": "Analytics, product analytics, and attribution tools for measuring email and marketing ROI.",
+      "path": "tools/analytics-attribution.md",
+      "url": "/docs/tools/analytics-attribution",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
       "id": "tools/automation-platforms",
       "title": "Automation Platforms",
       "sidebarLabel": "Automation Platforms",
@@ -86,6 +108,39 @@
       "description": "Curated email marketing tools split into newsletters, ESPs, builders, self-hosted platforms, deliverability, and growth automation.",
       "path": "tools/best-tools.mdx",
       "url": "/docs/tools/best-tools",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/cold-email-outbound",
+      "title": "Cold Email & Outbound Tools",
+      "sidebarLabel": "Cold Email & Outbound",
+      "description": "Tools for cold email sequences, outbound prospecting, and sales email automation.",
+      "path": "tools/cold-email-outbound.md",
+      "url": "/docs/tools/cold-email-outbound",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/crm-cdp",
+      "title": "CRM & Customer Data Platforms",
+      "sidebarLabel": "CRM & CDPs",
+      "description": "CRMs and customer data platforms that feed segments and journeys into email marketing.",
+      "path": "tools/crm-cdp.md",
+      "url": "/docs/tools/crm-cdp",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/customer-success-inapp",
+      "title": "Customer Success & In-App Messaging",
+      "sidebarLabel": "Customer Success & In-App",
+      "description": "Customer success platforms and in-app messaging tools that complement email lifecycle.",
+      "path": "tools/customer-success-inapp.md",
+      "url": "/docs/tools/customer-success-inapp",
       "section": "tools",
       "draft": false,
       "unlisted": false
@@ -135,6 +190,17 @@
       "unlisted": false
     },
     {
+      "id": "tools/email-verification-enrichment",
+      "title": "Email Verification & Enrichment",
+      "sidebarLabel": "Verification & Enrichment",
+      "description": "Tools for verifying email addresses, cleaning lists, and enriching contact data.",
+      "path": "tools/email-verification-enrichment.md",
+      "url": "/docs/tools/email-verification-enrichment",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
       "id": "tools/email-work-tools",
       "title": "Email Work Tools",
       "sidebarLabel": "Email Work Tools",
@@ -157,12 +223,45 @@
       "unlisted": false
     },
     {
+      "id": "tools/inbox-placement-testing",
+      "title": "Inbox Placement & Seed Testing",
+      "sidebarLabel": "Inbox Placement Testing",
+      "description": "Specialized tools for inbox placement testing and seed list monitoring.",
+      "path": "tools/inbox-placement-testing.md",
+      "url": "/docs/tools/inbox-placement-testing",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/landing-pages-forms",
+      "title": "Landing Pages & Forms",
+      "sidebarLabel": "Landing Pages & Forms",
+      "description": "Landing page builders, signup forms, and lead capture tools that feed email lists.",
+      "path": "tools/landing-pages-forms.md",
+      "url": "/docs/tools/landing-pages-forms",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
       "id": "tools/newsletter-platforms",
       "title": "Newsletter Platforms",
       "sidebarLabel": "Newsletter Platforms",
       "description": "Curated newsletter and creator email platforms for writers, publishers, and audience-first brands.",
       "path": "tools/newsletter-platforms.md",
       "url": "/docs/tools/newsletter-platforms",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/open-source-analytics-cdp",
+      "title": "Open Source Analytics & CDPs",
+      "sidebarLabel": "Open Source Analytics & CDPs",
+      "description": "Open-source analytics, product analytics, and customer data platforms.",
+      "path": "tools/open-source-analytics-cdp.md",
+      "url": "/docs/tools/open-source-analytics-cdp",
       "section": "tools",
       "draft": false,
       "unlisted": false
@@ -179,12 +278,45 @@
       "unlisted": false
     },
     {
+      "id": "tools/preference-centers-consent",
+      "title": "Preference Centers & Consent Tools",
+      "sidebarLabel": "Preference Centers & Consent",
+      "description": "Tools for preference centers, consent management, and privacy compliance in email.",
+      "path": "tools/preference-centers-consent.md",
+      "url": "/docs/tools/preference-centers-consent",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
       "id": "tools/self-hosted-esp",
       "title": "Self-Hosted ESPs",
       "sidebarLabel": "Self-Hosted ESPs",
       "description": "Self-hosted and SES-connected email marketing platforms you can run on your own infrastructure.",
       "path": "tools/self-hosted-esp.md",
       "url": "/docs/tools/self-hosted-esp",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/sms-multichannel",
+      "title": "SMS & Multichannel Messaging",
+      "sidebarLabel": "SMS & Multichannel",
+      "description": "SMS, WhatsApp, and multichannel messaging platforms that complement email marketing.",
+      "path": "tools/sms-multichannel.md",
+      "url": "/docs/tools/sms-multichannel",
+      "section": "tools",
+      "draft": false,
+      "unlisted": false
+    },
+    {
+      "id": "tools/transactional-email-apis",
+      "title": "Transactional Email APIs",
+      "sidebarLabel": "Transactional Email APIs",
+      "description": "Dedicated APIs and infrastructure for sending transactional email (password resets, receipts, notifications).",
+      "path": "tools/transactional-email-apis.md",
+      "url": "/docs/tools/transactional-email-apis",
       "section": "tools",
       "draft": false,
       "unlisted": false
