@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "chore(deps): bump the npm-minor-patch group across 1 directory with 3 updates",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/540",
+    "items": [
+      "Merged pull request #540",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/540"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add FirstSales to Delivery, outbound & infrastructure-owned",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/536",
     "items": [
