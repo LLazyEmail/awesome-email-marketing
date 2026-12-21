@@ -8,6 +8,8 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add TouchDrop under Email Marketing For eCommerce (supersedes #531) ([#552](https://github.com/LLazyEmail/awesome-email-marketing/pull/552))
+- Add FirstSales to Delivery, outbound & infrastructure-owned (supersedes #536) ([#551](https://github.com/LLazyEmail/awesome-email-marketing/pull/551))
 - Add AuthFix to Deliverability & Testing Tools (supersedes #527) ([#548](https://github.com/LLazyEmail/awesome-email-marketing/pull/548))
 - Add MailForge Gmail 102KB Checker to Deliverability & Testing Tools (supersedes #529) ([#547](https://github.com/LLazyEmail/awesome-email-marketing/pull/547))
 - Add SeeReal to Deliverability & Testing Tools (supersedes #530) ([#546](https://github.com/LLazyEmail/awesome-email-marketing/pull/546))
