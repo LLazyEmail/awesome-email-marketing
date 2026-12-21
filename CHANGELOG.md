@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Lead Generation Agency Email Readiness Index to Data Driven Email Marketing ([#523](https://github.com/LLazyEmail/awesome-email-marketing/pull/523))
 - Update Email Validation price to current pricing ([#521](https://github.com/LLazyEmail/awesome-email-marketing/pull/521))
 - Add VerifyFlow to Deliverability & Testing Tools ([#520](https://github.com/LLazyEmail/awesome-email-marketing/pull/520))
 - Add csv-import-preflight to Deliverability & Testing Tools ([#519](https://github.com/LLazyEmail/awesome-email-marketing/pull/519))
