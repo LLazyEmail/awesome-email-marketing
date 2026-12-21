@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add AuthFix to Deliverability & Testing Tools (supersedes #527) ([#548](https://github.com/LLazyEmail/awesome-email-marketing/pull/548))
 - Add MailForge Gmail 102KB Checker to Deliverability & Testing Tools (supersedes #529) ([#547](https://github.com/LLazyEmail/awesome-email-marketing/pull/547))
 - Add SeeReal to Deliverability & Testing Tools (supersedes #530) ([#546](https://github.com/LLazyEmail/awesome-email-marketing/pull/546))
 - Add Tech Stack Switching Report to Data Driven Email Marketing (supersedes #534) ([#545](https://github.com/LLazyEmail/awesome-email-marketing/pull/545))

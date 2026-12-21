@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add AuthFix to Deliverability & Testing Tools (supersedes #527)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/548",
+    "items": [
+      "Merged pull request #548",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/548"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add MailForge Gmail 102KB Checker to Deliverability & Testing Tools (supersedes #529)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/547",
     "items": [
