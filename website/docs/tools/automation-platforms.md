@@ -73,6 +73,7 @@ Filter on [Explore → automation](/explore?tag=automation), [esp](/explore?tag=
 - [Bulko](https://bulko.io) — Pay-as-you-go SMTP relay and cold email campaign platform with a REST API and MCP server; one-time packages from $5 for 5,000 emails, B2B outreach allowed under its acceptable use policy. Built by the submitter.
 - [FirstSales](https://firstsales.io) - AI SDR for cold email: finds and verifies leads, drafts each email for review, sends from unlimited warmed mailboxes and follows up. Paid, from $29/month. Built by the submitter.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP + OAuth), and automate LinkedIn and email outbound with optional user approval.
+- [Swift Outbox](https://swiftoutbox.com) - AI cold email software: reads each lead's website, writes one email per lead for you to review, and sends from your own mailboxes with free mailbox warm-up. Free plan; paid from $37/month. Built by the submitter.
 
 ## Comparisons
 
