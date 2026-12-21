@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Update Email Validation price to current pricing",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/521",
+    "items": [
+      "Merged pull request #521",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/521"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add VerifyFlow to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/520",
     "items": [

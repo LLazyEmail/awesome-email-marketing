@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Update Email Validation price to current pricing ([#521](https://github.com/LLazyEmail/awesome-email-marketing/pull/521))
 - Add VerifyFlow to Deliverability & Testing Tools ([#520](https://github.com/LLazyEmail/awesome-email-marketing/pull/520))
 - Add csv-import-preflight to Deliverability & Testing Tools ([#519](https://github.com/LLazyEmail/awesome-email-marketing/pull/519))
 - Add secu.tools Mail Auth to Deliverability & Testing Tools ([#518](https://github.com/LLazyEmail/awesome-email-marketing/pull/518))
