@@ -48,3 +48,4 @@ seo:
 
 - [EmailTimer.app](https://emailtimer.app) - Live email countdown timers, polls, weather widgets and personalised images that redraw on every open; paste one image tag into any ESP. Free for 5,000 opens a month. Built by the submitter.
 - [Due Date Reminders for Google Sheets](https://addons.greatwork.company/sheets-date-reminders) - Due Date Reminders emails people before the dates in your Google Sheet, on the day, and when a row is overdue. Each notice goes out once. Paid, $4.99/month. Built by the submitter.
+- [Cotton for Email Marketers](https://www.heycotton.app/for/email-marketers) - Chrome extension that drafts your newsletter in a Google Doc with sources, makes its pictures, grows the list with forms and answers replies in Gmail; your email platform does the sending. Freemium, from $15/month. Built by the submitter.
