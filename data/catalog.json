@@ -25,6 +25,18 @@
         "ai"
       ],
       "disclosure": "Built by the submitter"
+    },
+    {
+      "name": "VerifyFlow",
+      "url": "https://veriflowb2b.com",
+      "description": "Email verification for cold email teams: SMTP checks where the mail server allows them and MX, SPF and DMARC checks, sorted into SAFE, CATCH-ALL, UNKNOWN or DEAD. 500 free credits; one-time credit packs, unknown results not charged.",
+      "section": "Deliverability & Testing Tools",
+      "tags": [
+        "deliverability",
+        "email-verification",
+        "cold-email"
+      ],
+      "disclosure": "Built by the submitter"
     }
   ]
 }

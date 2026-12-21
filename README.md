@@ -147,6 +147,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [MAILALO Clean guide](https://mailalo.com/docs/clean) - Review a mailing list from CSV or TXT, get a quote for unique addresses and export classifications with reasons.
 * [MailVeri](https://mailveri.com) - Bulk and real-time email verification API and MCP server: SMTP, catch-all, disposable and role detection; pay-as-you-go credits that never expire, 1,000 free.
 * [BounceLayer](https://bouncelayer.com) - Email verification with an SMTP mailbox check, catch-all and disposable detection, and a plain-English reason for every result. Web app, REST API and MCP server; 300 free checks a month, unknown results not charged.
+* [VerifyFlow](https://veriflowb2b.com) - Email verification for cold email teams: SMTP checks where the mail server allows them and MX, SPF and DMARC checks, sorted into SAFE, CATCH-ALL, UNKNOWN or DEAD. 500 free credits; one-time credit packs, unknown results not charged. Built by the submitter.
 * [SolidPing](https://www.solidping.io) - Uptime monitoring with DNSBL blocklist checks (Spamhaus, SpamCop and others), SMTP, IMAP and POP3 checks, and a passive inbox check that alerts when a periodic email stops arriving. Open source (AGPL-3.0), self-hosted or hosted with a free tier.
 
 * [Pharos Email free tools](https://pharos.email/tools) - Free, no-signup SPF lookup counter (limit of 10), DMARC checker, one-pass domain health check (SPF, DKIM, DMARC, BIMI, MX, reverse DNS) and an SMTP bounce code reference.
