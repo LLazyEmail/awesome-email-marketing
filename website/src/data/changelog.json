@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add MailForge Gmail 102KB Checker to Deliverability & Testing Tools (supersedes #529)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/547",
+    "items": [
+      "Merged pull request #547",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/547"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add SeeReal to Deliverability & Testing Tools (supersedes #530)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/546",
     "items": [
