@@ -175,6 +175,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Zestify Cold Email Spam Checker](https://zestify7.online/cold-email-spam-checker/) - Free, no-signup client-side grader that checks cold email subjects and body copy against 165+ spam triggers, link counts, and readability. Built by the submitter.
 * [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 * [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
+* [AuthFix](https://authfix.app) - Free, no-signup checker for a domain's SPF, DKIM, DMARC and MX records, with a 0-100 score and plain-English findings, plus a free public JSON API and remote MCP server ([developers](https://authfix.app/developers)). Freemium: optional paid Fix Kit ($59 once) and Watch monitoring ($15/month). Built by the submitter.
 
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
