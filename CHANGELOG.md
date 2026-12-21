@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Cotton for Email Marketers to Tools for effective work with emails ([#526](https://github.com/LLazyEmail/awesome-email-marketing/pull/526))
 - Add NewsletterSoft Spam Test to Deliverability & Testing Tools ([#525](https://github.com/LLazyEmail/awesome-email-marketing/pull/525))
 - Add Noetio email marketing tools ([#524](https://github.com/LLazyEmail/awesome-email-marketing/pull/524))
 - Add Lead Generation Agency Email Readiness Index to Data Driven Email Marketing ([#523](https://github.com/LLazyEmail/awesome-email-marketing/pull/523))

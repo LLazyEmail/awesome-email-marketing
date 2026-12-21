@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Cotton for Email Marketers to Tools for effective work with emails",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/526",
+    "items": [
+      "Merged pull request #526",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/526"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add NewsletterSoft Spam Test to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/525",
     "items": [
