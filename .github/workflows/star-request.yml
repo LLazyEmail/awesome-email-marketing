@@ -9,5 +9,5 @@ permissions:
 
 jobs:
   comment:
-    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-star-request.yml@v2
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-star-request.yml@v2.20.1
     secrets: inherit

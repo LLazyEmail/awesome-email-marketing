@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   changelog:
-    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-changelog.yml@v2
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-changelog.yml@v2.20.1
     with:
       working-directory: website
       cache-dependency-path: website/package-lock.json
