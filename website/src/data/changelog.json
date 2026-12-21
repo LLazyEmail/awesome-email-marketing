@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Dmarcor to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/517",
+    "items": [
+      "Merged pull request #517",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/517"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "docs: sync Express Email OTP Login into Cool Projects (from #329)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/541",
     "items": [
