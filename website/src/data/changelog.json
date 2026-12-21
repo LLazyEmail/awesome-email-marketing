@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add traxy to Delivery, outbound & infrastructure-owned (supersedes #538)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/550",
+    "items": [
+      "Merged pull request #550",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/550"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add TouchDrop under Email Marketing For eCommerce (supersedes #531)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/552",
     "items": [
