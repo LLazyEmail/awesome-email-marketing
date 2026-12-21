@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Add Tech Stack Switching Report to Data Driven Email Marketing (supersedes #534)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/545",
+    "items": [
+      "Merged pull request #545",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/545"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Add Email Validator to Deliverability & Testing Tools (supersedes #535)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/544",
     "items": [
