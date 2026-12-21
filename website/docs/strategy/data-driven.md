@@ -40,6 +40,7 @@ seo:
 - [Better Emails With Data-Driven Marketing: A Beginner’s Guide](https://web.archive.org/web/20260419015852/https://www.tye.io/en/blog/data-driven-email-marketing/) (archived)
 - [How to Get Started with Data-Driven Email Marketing](https://clevertap.com/blog/get-started-with-data-driven-email-marketing/)
 - [Cold Email Italy Observatory](https://github.com/arnold222a/osservatorio-cold-email-italia) - Open dataset of 723 Italian B2B cold email campaigns (3.7M emails) with reply-rate benchmarks by industry, CC BY 4.0
+- [Lead Generation Agency Email Readiness Index](https://github.com/muhalaa/lead-generation-agency-email-readiness-index) - Open dataset of the MX, SPF and DMARC records (DKIM, BIMI and MTA-STS reported) of 348 B2B lead generation and cold email agency domains, read from public DNS on 9 Dec 2026 and graded A to F, with totals by size, country and source and only the agencies graded A or B named, CC BY 4.0. Built by the submitter (ROI Maximizer, itself a lead generation agency).
 
 ## Suggested reading order
 
