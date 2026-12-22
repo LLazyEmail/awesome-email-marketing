@@ -36,6 +36,8 @@ seo:
 
 All-in-one email service providers for campaigns, lists, analytics, and everyday email marketing.
 
+## Core platforms
+
 - [AWeber](https://aweber.com) - is an email marketing tool that allows you to: create a mailing list and capture data onto it; design newsletters that can be sent to the subscribers on your list; automate your email marketing via use of 'autoresponders' view and analyse statistics related to your email marketing campaigns.
 - [BenchMark](https://benchmarkemail.com) - is a simple email marketing tool for anyone who needs to send personalized email at scale.
 - [Campaign Monitor](https://campaignmonitor.com) - is a global technology company that provides an email marketing platform that's easy to use yet extremely powerful
@@ -55,5 +57,13 @@ All-in-one email service providers for campaigns, lists, analytics, and everyday
 - [Sendaro](https://sendaro.email) - Transactional email API with a Node.js/TypeScript SDK, signed webhooks, idempotency keys and scheduled sending. Pro plan: $17/month for 50,000 emails. Built by the submitter.
 - [SendX](https://sendx.io) - makes it easy to be a responsible email marketer
 - [Transmitly](https://transmitly.io) - Transactional email API and SMTP relay with inbound inboxes, MCP support, and delivery states. Free plan: 6,000 emails/month, 200/day, 3 domains. Built by the submitter.
+
+## Popular & modern platforms
+
+- [Brevo](https://www.brevo.com) - All-in-one email, SMS, and marketing automation platform (formerly Sendinblue).
+- [Klaviyo](https://www.klaviyo.com) - Ecommerce-focused email and SMS marketing with strong personalization and analytics.
+- [ActiveCampaign](https://www.activecampaign.com) - Advanced automation, CRM, and email marketing platform.
+- [Omnisend](https://www.omnisend.com) - Ecommerce email and SMS automation with product-driven workflows.
+- [Sender](https://www.sender.net) - Affordable email marketing and automation with a free plan.
 
 Browse with tags on [Explore](/explore).
