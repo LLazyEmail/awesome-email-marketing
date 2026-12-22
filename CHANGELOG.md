@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Docs/expand public api v1.1 ([#557](https://github.com/LLazyEmail/awesome-email-marketing/pull/557))
 - Docs/expand main categories 5 tools ([#560](https://github.com/LLazyEmail/awesome-email-marketing/pull/560))
 - Docs/add ai agents email ([#559](https://github.com/LLazyEmail/awesome-email-marketing/pull/559))
 - Docs/add martech categories ([#558](https://github.com/LLazyEmail/awesome-email-marketing/pull/558))
