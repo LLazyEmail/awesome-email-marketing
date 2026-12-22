@@ -38,7 +38,7 @@ Auto-generated list of every markdown/MDX page under `website/docs/` (150 pages)
 
 ## Start here
 
-- [Public API](./api.mdx) (`api.mdx`) → [`/docs/api`](/docs/api) — JSON exports for the Awesome Email Marketing catalog, metrics, glossary, and Industry Leaders articles.
+- [Public API](./api.mdx) (`api.mdx`) → [`/docs/api`](/docs/api) — JSON exports for the Awesome Email Marketing catalog, metrics, glossary, and Industry Leaders articles. Enriched schema, filtered endpoints, and OpenAPI.
 - [Changelog](./changelog.mdx) (`changelog.mdx`) → [`/docs/changelog`](/docs/changelog) — What changed in the Awesome Email Marketing website and library.
 - [Glossary](./glossary.mdx) (`glossary.mdx`) → [`/docs/glossary`](/docs/glossary) — Plain-English definitions for common email marketing terms.
 - [Overview](./intro.md) (`intro.md`) → [`/docs`](/docs) — Curated email marketing tools, strategy guides, templates, and development resources.

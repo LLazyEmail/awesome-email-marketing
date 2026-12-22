@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T07:48:30.509Z",
+  "generatedAt": "2026-12-22T08:42:48.530Z",
   "count": 150,
   "pages": [
     {
       "id": "api",
       "title": "Public API",
       "sidebarLabel": "Public API",
-      "description": "JSON exports for the Awesome Email Marketing catalog, metrics, glossary, and Industry Leaders articles.",
+      "description": "JSON exports for the Awesome Email Marketing catalog, metrics, glossary, and Industry Leaders articles. Enriched schema, filtered endpoints, and OpenAPI.",
       "path": "api.mdx",
       "url": "/docs/api",
       "section": "root",
