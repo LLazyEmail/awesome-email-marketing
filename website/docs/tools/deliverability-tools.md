@@ -118,6 +118,12 @@ Browse with tags on [Explore](/explore).
 - [Sending Limits](https://sendinglimits.com/) - Free, no-signup reference of the sending limits of mailbox providers, email APIs and cold email tools (per day, hour and message), each with a link to and a quote from the provider's own page, plus a calculator of mailboxes and domains for a daily volume. Built by the submitter.
 - [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 
+- [InboxAlly](https://inboxally.com) - Inbox placement testing and seed list monitoring.
+- [Warmup Inbox](https://warmupinbox.com) - Automated email warm-up service for improving sender reputation.
+- [Mailwarm](https://mailwarm.com) - Email warm-up and deliverability tool.
+- [Folderly](https://folderly.com) - Deliverability monitoring and inbox placement insights.
+- [MxToolbox](https://mxtoolbox.com) - DNS, blacklist, and email diagnostics tools.
+
 ## Related
 
 - [Best Tools](./best-tools)

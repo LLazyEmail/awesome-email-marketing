@@ -36,6 +36,8 @@ seo:
 
 Curated newsletter and creator email platforms for writers, publishers, and audience-first brands.
 
+## Creator & publisher platforms
+
 - [BirdSend](https://birdsend.co) - Don't waste paying 3-5X more on an expensive email marketing tool
 - [Beehiiv](https://www.beehiiv.com/) - Newsletter platform for publishers, with paid subscriptions and built-in growth tools.
 - [Butondown](https://buttondown.email) - The easiest way to write/grow/build/launch/share/run/ your newsletter
@@ -53,5 +55,13 @@ Curated newsletter and creator email platforms for writers, publishers, and audi
 - [Substack](https://substack.com) - Paid newsletters made simple
 - [TinyLetter](https://tinyletter.com) - Email for people with something to say
 - [Upscribe](https://upscribe.net) - Upscribe Newsletter Creator: Email Capture Sign Up Forms, Marketing & Sequences Tool. No more battling with your email newsletter tool…
+
+## Additional platforms
+
+- [Kit](https://kit.com) - Creator-focused email and automation platform (formerly ConvertKit), free up to 10,000 subscribers.
+- [Buttondown](https://buttondown.com) - Simple Markdown-based newsletter tool with a strong developer focus and API.
+- [beehiiv](https://www.beehiiv.com) - Growth-oriented newsletter platform with monetization, referral tools, and analytics.
+- [Revue](https://getrevue.co) - (Archived) Twitter-owned newsletter tool focused on writers and publishers.
+- [Ghost](https://ghost.org) - Open-source publishing platform with built-in newsletters, memberships, and paid subscriptions.
 
 Browse with tags on [Explore → newsletter](/explore?tag=newsletter) or [esp](/explore?tag=esp).
