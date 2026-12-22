@@ -298,6 +298,7 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [FirstSales](https://firstsales.io) - AI SDR for cold email: finds and verifies leads, drafts each email for review, sends from unlimited warmed mailboxes and follows up. Paid, from $29/month. Built by the submitter.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP + OAuth), and automate LinkedIn and email outbound with optional user approval.
 - [Swift Outbox](https://swiftoutbox.com) - AI cold email software: reads each lead's website, writes one email per lead for you to review, and sends from your own mailboxes with free mailbox warm-up. Free plan; paid from $37/month. Built by the submitter.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B outbound and sales engagement platform with Research Tables, 5-provider verified email/mobile waterfall enrichment, multichannel email/LinkedIn/parallel-dialer sequences, 2-way Attio & HubSpot sync, and a hosted MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`)
 
 
 ## Tools for effective work with emails
