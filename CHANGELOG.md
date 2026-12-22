@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Docs/expand main categories 5 tools ([#560](https://github.com/LLazyEmail/awesome-email-marketing/pull/560))
 - Docs/add ai agents email ([#559](https://github.com/LLazyEmail/awesome-email-marketing/pull/559))
 - Docs/add martech categories ([#558](https://github.com/LLazyEmail/awesome-email-marketing/pull/558))
 - Add Swift Outbox and its free email verifier (supersedes #553) ([#556](https://github.com/LLazyEmail/awesome-email-marketing/pull/556))
