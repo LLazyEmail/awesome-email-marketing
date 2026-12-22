@@ -51,6 +51,7 @@ Browse with tags on [Explore](/explore).
 - [BounceLayer](https://bouncelayer.com) - Email verification with an SMTP mailbox check, catch-all and disposable detection, and a plain-English reason for every result. Web app, REST API and MCP server; 300 free checks a month, unknown results not charged.
 - [VerifyFlow](https://veriflowb2b.com) - Email verification for cold email teams: SMTP checks where the mail server allows them and MX, SPF and DMARC checks, sorted into SAFE, CATCH-ALL, UNKNOWN or DEAD. 500 free credits; one-time credit packs, unknown results not charged. Built by the submitter.
 - [Swift Outbox Email Verifier](https://swiftoutbox.com/tools/email-verifier) - Free, no-signup check of one email address: format, domain and mail server, then a live mailbox check with no message sent; returns Valid, Risky, Invalid or Unknown with the reason. Built by the submitter.
+- [ScrapingRabbit Email Verifier](https://scrapingrabbit.com/free-tools/email-verifier) - Free, no-signup check of one email address: format, MX records, disposable domain, role address and free provider. No SMTP mailbox check, so it cannot confirm that an inbox exists. Built by the submitter.
 - [SeeReal](https://seereal.email) - Checks signup emails at the form, before they reach your list: throwaway temp-mail inboxes (including brand-new domains no blocklist has yet), dead domains, typos like gmial.com and AI agent inboxes. REST API and WordPress, Supabase and Better Auth plugins; free beta key with 1,000 checks. Built by the submitter.
 - [SimpleVerifier](https://simpleverifier.com) - Email list verification with a live SMTP mailbox check: each address comes back valid, risky or invalid with a reason, and catch-all or unconfirmed mailboxes stay risky. Free checks to start, then monthly plans; API and MCP server on paid plans.
 - [Email Validation](https://email-validation.org/) - Validate email addresses in bulk or via API/MCP, one-time packs from $22 for 10,000 credits, up to 500 free credits.
@@ -88,6 +89,7 @@ Browse with tags on [Explore](/explore).
 - [12happy MX Lookup](https://www.12hpy.com/tools/mx-lookup) - Free, no-signup lookup of a domain's MX records and their priority, from its own nameservers and from Google, Cloudflare and Quad9 in three locations. Built by the submitter.
 - [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 - [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
+- [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free, no-signup browser DNS workbench checking recursive SPF lookups (RFC 7208), 12+ DKIM selectors, DMARC alignment, BIMI, and 2026 Google/Yahoo/Microsoft bulk-sender compliance via Cloudflare DoH. Built by the submitter.
 
 ## Testing, warmup & delivery
 
