@@ -87,6 +87,7 @@ Browse with tags on [Explore](/explore).
 - [12happy MX Lookup](https://www.12hpy.com/tools/mx-lookup) - Free, no-signup lookup of a domain's MX records and their priority, from its own nameservers and from Google, Cloudflare and Quad9 in three locations. Built by the submitter.
 - [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 - [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
+- [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free, no-signup browser DNS workbench checking recursive SPF lookups (RFC 7208), 12+ DKIM selectors, DMARC alignment, BIMI, and 2026 Google/Yahoo/Microsoft bulk-sender compliance via Cloudflare DoH. Built by the submitter.
 
 ## Testing, warmup & delivery
 
