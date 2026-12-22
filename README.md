@@ -129,7 +129,8 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 
 ### Deliverability & Testing Tools
 
-* [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
+- [Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/email-deliverability-checker) - Free no-signup DNS email deliverability checker (MX, SPF, DKIM, DMARC) with a 0-100 score, copy-paste DNS fixes, and shareable audit links. Built by the submitter.
+- * [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
 - [Dmarcor](https://dmarcor.com) - DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards. Paid, from $19/month, 30-day free trial. Built by the submitter.
 * [MailForge Gmail 102KB Checker](https://mailforge-bjv.pages.dev/gmail-102kb-clipping-checker) - Client-side HTML email byte meter for Gmail's 102 KB clipping limit, with Outlook Flexbox/Grid checks and dark-mode preview. Free browser tools, paid template pack. Built by the submitter.
 * [Mailtrap](https://mailtrap.io) - Email API and SMTP for transactional and bulk email, with dedicated IPs, automated IP warm-up and reputation alerts, plus Email Sandbox to test emails before they reach real recipients.
