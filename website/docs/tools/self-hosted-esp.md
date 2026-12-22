@@ -39,6 +39,8 @@ Self-hosted and SES-connected email marketing platforms you can run on your own 
 
 Related: [Open Source Tools](./open-source-tools).
 
+## Core self-hosted platforms
+
 - [Interspire](https://interspire.com) - Self-hosted Email Marketing Software
 - [Listmonk](https://listmonk.app) - is a standalone, self-hosted, newsletter and mailing list manager. It is fast, feature-rich, and packed into a single binary. It uses a PostgreSQL (⩾ v9. 4) database as its data store.
 - [Mailster](https://mailster.co) - is an easy to use Email Newsletter Plugin for WordPress
@@ -55,5 +57,13 @@ Related: [Open Source Tools](./open-source-tools).
 - [Keila](https://www.keila.io) - Open-source newsletter tool with a modern interface.
 - [phpList](https://www.phplist.org) - Long-standing open-source newsletter and email marketing software.
 - [Dittofeed](https://www.dittofeed.com) - Open-source customer engagement / messaging platform (event-triggered).
+
+## Open-source email sending APIs & servers
+
+- [Postal](https://github.com/postalserver/postal) - Open-source mail delivery platform (MIT). Own SMTP servers, HTTP API, webhooks, and IP pools. Full self-hosted inbound + outbound.
+- [Plunk](https://github.com/useplunk/plunk) - Open-source email platform (AGPL-3.0) for transactional email, campaigns, and workflows. Self-host or use hosted; sends via Amazon SES. REST API + SMTP.
+- [useSend](https://github.com/unsend-dev/unsend) - Open-source sending infrastructure (AGPL-3.0) on Amazon SES. Transactional API, SMTP relay, dashboard, webhooks, and campaigns.
+- [opensend.cc](https://github.com/kamalpanara/opensend) - Self-hosted Resend-compatible email API (Apache-2.0). REST API + SMTP; uses AWS SES or any SMTP relay.
+- [e2a](https://github.com/tokencanopy/e2a) - Open-source email API for applications and AI agents (Apache-2.0). Two-way inboxes, inbound SMTP, webhooks, and MCP support.
 
 Browse with tags on [Explore → self-hosted](/explore?tag=self-hosted) or [esp](/explore?tag=esp).
