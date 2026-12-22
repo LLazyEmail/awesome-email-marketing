@@ -37,6 +37,12 @@ seo:
 
 Dedicated APIs and infrastructure for sending transactional email (password resets, receipts, notifications, etc.).
 
-This page is a stub — tools will be added soon.
+- [Resend](https://resend.com) - Developer-first transactional email API with excellent DX, React Email support, and MCP server.
+- [Postmark](https://postmarkapp.com) - Reliable transactional email specialist known for strong deliverability and fast delivery.
+- [Amazon SES](https://aws.amazon.com/ses/) - Low-cost, scalable email sending service from AWS; ideal for high volume when you manage ops.
+- [Mailgun](https://www.mailgun.com) - Transactional email API and SMTP with strong routing, validation, and webhooks.
+- [SendGrid](https://sendgrid.com) - Widely used transactional and marketing email platform with robust APIs.
+- [Loops](https://loops.so) - Combined transactional and marketing email for SaaS, with event-driven workflows.
+- [Mailtrap](https://mailtrap.io) - Email testing sandbox plus transactional sending API and SMTP.
 
 Browse related tags on [Explore → transactional](/explore?tag=transactional) or [esp](/explore?tag=esp).

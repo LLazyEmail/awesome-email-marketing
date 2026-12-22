@@ -117,6 +117,12 @@ Browse with tags on [Explore](/explore).
 - [NewsletterSoft Spam Test](https://www.newslettersoft.com/herramientas/test-de-spam/) - Send a campaign to a single-use address and get its SpamAssassin and rspamd scores plus SPF, DKIM, DMARC, BIMI, DNS, blocklist, content and header checks, with a 0-100 score and what to fix first. Free, no-signup, 2 tests/day (UI and report in Spanish). Built by the submitter.
 - [Validity](https://www.validity.com/) - Email deliverability and data quality tools.
 
+- [InboxAlly](https://inboxally.com) - Inbox placement testing and seed list monitoring.
+- [Warmup Inbox](https://warmupinbox.com) - Automated email warm-up service for improving sender reputation.
+- [Mailwarm](https://mailwarm.com) - Email warm-up and deliverability tool.
+- [Folderly](https://folderly.com) - Deliverability monitoring and inbox placement insights.
+- [MxToolbox](https://mxtoolbox.com) - DNS, blacklist, and email diagnostics tools.
+
 ## Related
 
 - [Best Tools](./best-tools)

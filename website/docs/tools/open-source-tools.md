@@ -40,3 +40,8 @@ seo:
 - [SendPortal](https://sendportal.io/)
 - [Lightmeterc](https://lightmeter.io/)
 
+- [Listmonk](https://listmonk.app) - High-performance, self-hosted newsletter and mailing list manager.
+- [Postal](https://github.com/postalserver/postal) - Complete open-source mail server and delivery platform.
+- [Keila](https://www.keila.io) - Modern open-source newsletter tool.
+- [phpList](https://www.phplist.org) - Established open-source email marketing and newsletter software.
+- [Dittofeed](https://www.dittofeed.com) - Open-source customer messaging and engagement platform.
