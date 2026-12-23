@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-23",
+    "title": "Add DMARCPulse to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/571",
+    "items": [
+      "Merged pull request #571",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/571"
+    ]
+  },
+  {
+    "date": "2026-12-23",
     "title": "Add Domain Audit Free to Deliverability & Testing Tools",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/567",
     "items": [
