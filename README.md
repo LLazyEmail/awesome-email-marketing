@@ -129,9 +129,11 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 
 ### Deliverability & Testing Tools
 
+- [Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/email-deliverability-checker) - Free no-signup DNS email deliverability checker (MX, SPF, DKIM, DMARC) with a 0-100 score, copy-paste DNS fixes, and shareable audit links. Built by the submitter.
 - [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free, no-signup browser DNS workbench checking recursive SPF lookups (RFC 7208), 12+ DKIM selectors, DMARC alignment, BIMI, and 2026 Google/Yahoo/Microsoft bulk-sender compliance via Cloudflare DoH. Built by the submitter.
 * [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
 - [Dmarcor](https://dmarcor.com) - DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards. Paid, from $19/month, 30-day free trial. Built by the submitter.
+- [DMARCPulse](https://getdmarcpulse.com) - Instant no-signup DMARC, SPF, DKIM, MTA-STS, and BIMI DNS compliance checker with Google/Yahoo/Microsoft bulk-sender readiness scoring, MIT CLI/MCP server, and continuous monitoring from $49/mo. Built by the submitter.
 * [MailForge Gmail 102KB Checker](https://mailforge-bjv.pages.dev/gmail-102kb-clipping-checker) - Client-side HTML email byte meter for Gmail's 102 KB clipping limit, with Outlook Flexbox/Grid checks and dark-mode preview. Free browser tools, paid template pack. Built by the submitter.
 * [Mailtrap](https://mailtrap.io) - Email API and SMTP for transactional and bulk email, with dedicated IPs, automated IP warm-up and reputation alerts, plus Email Sandbox to test emails before they reach real recipients.
 * [Emailens](https://emailens.dev) - Lints HTML email against 21 clients (Outlook Classic, Gmail, Apple Mail and more) with per-client CSS support, dark mode simulation and copy-paste fixes. Free tier, plus a CLI, GitHub Action and MCP server.
@@ -155,6 +157,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Swift Outbox Email Verifier](https://swiftoutbox.com/tools/email-verifier) - Free, no-signup check of one email address: format, domain and mail server, then a live mailbox check with no message sent; returns Valid, Risky, Invalid or Unknown with the reason. Built by the submitter.
 * [ScrapingRabbit Email Verifier](https://scrapingrabbit.com/free-tools/email-verifier) - Free, no-signup check of one email address: format, MX records, disposable domain, role address and free provider. No SMTP mailbox check, so it cannot confirm that an inbox exists. Built by the submitter.
 * [SeeReal](https://seereal.email) - Checks signup emails at the form, before they reach your list: throwaway temp-mail inboxes (including brand-new domains no blocklist has yet), dead domains, typos like gmial.com and AI agent inboxes. REST API and WordPress, Supabase and Better Auth plugins; free beta key with 1,000 checks. Built by the submitter.
+* [Mailbite](https://mailbite.io) - Email verification with monthly plans from $19.90 for 25,000 checks and 100 free verifications every month: syntax, MX, disposable and mailbox checks, bulk CSV and an API with a signed webhook. Built by the submitter.
 * [SolidPing](https://www.solidping.io) - Uptime monitoring with DNSBL blocklist checks (Spamhaus, SpamCop and others), SMTP, IMAP and POP3 checks, and a passive inbox check that alerts when a periodic email stops arriving. Open source (AGPL-3.0), self-hosted or hosted with a free tier.
 
 * [Pharos Email free tools](https://pharos.email/tools) - Free, no-signup SPF lookup counter (limit of 10), DMARC checker, one-pass domain health check (SPF, DKIM, DMARC, BIMI, MX, reverse DNS) and an SMTP bounce code reference.
