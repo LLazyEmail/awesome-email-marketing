@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-23",
+    "title": "Add Domain Audit Free to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/567",
+    "items": [
+      "Merged pull request #567",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/567"
+    ]
+  },
+  {
+    "date": "2026-12-23",
     "title": "Add Mailbite (email verification)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/566",
     "items": [
