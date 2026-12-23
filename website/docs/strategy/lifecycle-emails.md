@@ -57,7 +57,7 @@ Filter related tools on [Explore → automation](/explore?tag=automation) or [tr
 
 - [10 examples using email for lifecycle marketing](https://www.campaignmonitor.com/blog/email-marketing/10-examples-using-email-for-lifecycle-marketing/)
 - [7 Must-Have Lifecycle Email Campaigns to Grow Your Business](https://customer.io/blog/product-lifecycle-email/)
-- [5 Must-Have Email Lifecycle Campaigns and How to Build Them](https://www.mailcharts.com/blog/lifecycle-campaigns)
+- [5 Must-Have Email Lifecycle Campaigns and How to Build Them](https://web.archive.org/web/20261119133450/https://www.mailcharts.com/blog/lifecycle-campaigns)
 - [Customer Lifecycle Marketing](https://www.optimove.com/resources/learning-center/customer-lifecycle-marketing)
 
 ## Ecommerce & retail
