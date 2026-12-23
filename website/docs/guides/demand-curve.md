@@ -47,7 +47,6 @@ Browse newsletter tools on [Explore → newsletter](/explore?tag=newsletter).
 ## On-demand & partner newsletters
 
 - [How to Send Newsletters On Demand](https://blog.feedly.com/how-to-send-newsletters-on-demand/)
-- [On demand newsletters](http://www.tlehs.com/on-demand-newsletters) (discontinued)
 - [Deliver personalized news and targeted newsletters based on preferences](https://www.impartner.com/news-on-demand/)
 - [Partnerdemand newsletters](https://web.archive.org/web/20260113221106/https://www.partnerdemand.com/hpi/newsletters) (archived)
 - [IT/Cyber security expert newsletters](https://www.it-on-demand.com/free-stuff/newsletters/)

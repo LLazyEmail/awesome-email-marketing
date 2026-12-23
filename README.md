@@ -141,13 +141,12 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Email Campaign Preflight](https://github.com/Kndll33/email-campaign-preflight-demo) - Offline HTML campaign QA with machine-readable JSON and client-readable Markdown reports.
 * [Sendgrid](https://sendgrid.com) - Email delivery service
 * [Sparkpost](https://sparkpost.com) - is the world’s first and only predictive email intelligence platform
-* [Inboxproof](https://inboxproof-phi.vercel.app/) - Free, no-signup email deliverability audit: SPF, DKIM, DMARC, TLS and IP reputation in ~30s, with a spam-risk score.
 * [Bulk Email Verifier](https://apify.com/wintersworks/bulk-email-verifier-dns) - Clean a list before sending: syntax, MX lookup, disposable/role/typo flags and a 0-100 score, DNS only (no SMTP pings). $0.70 per 1,000 emails.
 * [Email Forgery Check](https://stephen-psaradellis.github.io/demos/email-forgery-check.html) - Free, no-signup check of whether anyone can send mail as your domain: reads SPF, DMARC, common DKIM selectors and MX from public DNS in your browser and explains each gap in plain words. MIT, open source. ([source](https://github.com/Stephen-Psaradellis/email-forgery-check))
 * [SPF, DKIM and DMARC alignment lesson](https://artigram.cafeboon.com/p/wpjtfzc) - Free, no-signup explorable lesson: flip the envelope sender, the DKIM signing domain and the alignment mode, guess six cases and break the SPF 10-lookup limit. Runs in the browser. Posted on ArtiGram, which I built.
-* [oneclick-check](https://github.com/dimonch-byte/oneclick-check) - Free, offline check of one sent message's raw headers for RFC 8058 one-click unsubscribe (Gmail/Yahoo bulk sender rule): https List-Unsubscribe, List-Unsubscribe-Post, and DKIM h= coverage. Stdlib Python, MIT.
 * [ClearMyInbox List-Unsubscribe Checker](https://www.clearmyinbox.ai/tools/list-unsubscribe-checker) - Free, no-signup check of one message's raw headers for RFC 8058 one-click unsubscribe (Gmail/Yahoo bulk sender rule): https and mailto targets, List-Unsubscribe-Post, and DKIM presence. Runs in the browser; nothing is uploaded. Built by the submitter.
 * [Email List Cleaner](https://apify.com/tidytools/bulk-email-validator) - Bulk list cleaning before a send: syntax, MX, disposable, role and free-provider checks with typo suggestions; no SMTP probing. Pay per use ($0.50 per 1,000 addresses).
+* [WorkEmailFinder CSV Email List Cleaner](https://workemailfinder.com/tools/csv-email-cleaner) - Free, no-signup check of up to 500 addresses from a list or CSV: typos, duplicates, dead domains, disposable and role inboxes, then download the clean list. Built by the submitter.
 * [Bulk Email Validator](https://apify.com/rel8ble/email-validator) - Pre-send list check: syntax, MX, SPF and DMARC lookups, disposable, role-account and typo flags with a 0-100 score and reason codes; DNS only, no SMTP mailbox check. Pay per use ($0.30 per 1,000 emails), unknown results not charged. Built by the submitter.
 * [Email Validator](https://apify.com/datarelay/email-validator) - Clean a list before sending: syntax, domain and MX checks, disposable, role and free-provider flags, typo fixes and a verdict per address; optional SPF/DMARC, no SMTP probing. Pay per use ($0.68 per 1,000 emails on the free Apify plan). Built by the submitter.
 * [MAILALO Clean guide](https://mailalo.com/docs/clean) - Review a mailing list from CSV or TXT, get a quote for unique addresses and export classifications with reasons.
@@ -387,7 +386,7 @@ Docs: [`website/docs/strategy/lifecycle-emails.md`](./website/docs/strategy/life
 
 - [10 examples using email for lifecycle marketing](https://www.campaignmonitor.com/blog/email-marketing/10-examples-using-email-for-lifecycle-marketing/)
 - [7 Must-Have Lifecycle Email Campaigns to Grow Your Business](https://customer.io/blog/product-lifecycle-email/)
-- [5 Must-Have Email Lifecycle Campaigns and How to Build Them](https://www.mailcharts.com/blog/lifecycle-campaigns)
+- [5 Must-Have Email Lifecycle Campaigns and How to Build Them](https://web.archive.org/web/20261119133450/https://www.mailcharts.com/blog/lifecycle-campaigns)
 - [Customer Lifecycle Marketing](https://www.optimove.com/resources/learning-center/customer-lifecycle-marketing)
 
 ### Ecommerce & retail
@@ -479,7 +478,6 @@ Docs: [`website/docs/guides/demand-curve.md`](./website/docs/guides/demand-curve
 #### On-demand & partner newsletters
 
 - [How to Send Newsletters On Demand](https://blog.feedly.com/how-to-send-newsletters-on-demand/)
-- [On demand newsletters](http://www.tlehs.com/on-demand-newsletters) (discontinued)
 - [Deliver personalized news and targeted newsletters based on preferences](https://www.impartner.com/news-on-demand/)
 - [Partnerdemand newsletters](https://web.archive.org/web/20260113221106/https://www.partnerdemand.com/hpi/newsletters) (archived)
 - [IT/Cyber security expert newsletters](https://www.it-on-demand.com/free-stuff/newsletters/)
@@ -688,7 +686,6 @@ Showcase projects (compilers like Inky/Premailer live under Frameworks above).
 - [200+ newsletters: a crowdsourced list of must-read emails](https://medium.com/an-idea-for-you/25-newsletters-worth-inviting-into-your-inbox-62046f871a63) 
 - [Amazing email newsletters for bloggers/technology/scientists/startups/crypto/investing/finance/marceter/fitnesses](https://letterlist.com/)
 - [Really Good Emails Newsletter](https://reallygoodemails.com/emails/really-good-emails-weekly) — Curated examples and email inspiration.
-- [Email on Acid Newsletter](https://www.emailonacid.com/blog/article/email-marketing/email-on-acids-email-newsletter/) (discontinued) — Deliverability and QA insights.
 - [Email Love Newsletter](https://emaillove.com/newsletter) — Design and campaign inspiration.
 - [Email Weekly Newsletter](https://www.getrevue.co/profile/emailweekly) — Weekly email industry roundup. (Revue shut down in January 2023; no archived copy found)
 - [StampReady](https://www.stampready.net/) — Email template tool and editor for building and managing HTML emails.
@@ -776,7 +773,7 @@ Curated devops, cloud, Kubernetes, mobile, AI, security, marketing and startup n
 - [The Pricing Newsletter](https://web.archive.org/web/20260403044644/https://taprun.com/contact/) (archived) — Lessons and news articles to help startups and business owners implement pricing strategy.
 - [FBA monthly](https://www.fbamonthly.com/) — The month's most important news articles and blog posts regarding Amazon businesses.
 - [Capital minded](https://capitalminded.com/) — Weekly intelligence brief on navigating the index fund age, understanding the economy, and hacking capitalism.
-- [AngelList Weekly](https://angel.co/newsletters) — The best of the startup world, curated weekly.
+- [AngelList Weekly](https://web.archive.org/web/20230321005615/https://angel.co/newsletters) — The best of the startup world, curated weekly. (archived copy)
 - [Startup Curated](https://startup.curated.co/) — The startup community's newsletter with the best content from and for founders.
 
 ### Awesome news
