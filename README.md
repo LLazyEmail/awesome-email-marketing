@@ -121,6 +121,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Colorlib](https://colorlib.com) - is the most popular WordPress theme specific online resource which serves over 1 million pageviews each month
 * [DevData HTML Email Builder](https://devdata.windseed.app/tools/html-email-template-builder) - Free browser-local responsive HTML email builder with inline CSS, Outlook MSO VML buttons, WCAG AA contrast checks, and a Gmail 102 KB clipping byte counter. Core builder and copy-HTML free forever, $10 one-time Pro for formal file downloads; 0 KB uploaded. Built by the submitter.
 * [EMAIL.md](https://github.com/kingadow/email-design-md) - A free design system for email that AI can follow, with a Figma checklist, Claude skills and a full demo brand
+* [HtmlDrag](https://htmldrag.com/editors) - Browser-based visual HTML and email editor with drag-and-drop editing, targeted block-scoped AI refinement, and 100+ free no-signup web and email utilities (including Gmail 102 KB size check, dark mode preview, CSS inliner, and accessibility checks). Core editor and utilities free; optional pay-as-you-go credit packs for AI refinement. Built by the submitter.
 * [Mailbakery](https://mailbakery.com) - simply beautiful custom email marketing newsletter templates, design and code email templates for marketing campaigns
 * [MJML](https://mjml.io/) - Open-source markup language for responsive email.
 * [Postcards](https://designmodo.com/postcards) - Create awesome emails with drag & drop simplicity
