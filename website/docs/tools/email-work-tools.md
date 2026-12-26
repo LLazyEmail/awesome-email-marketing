@@ -45,6 +45,7 @@ seo:
 - [ZeroBounce](https://www.zerobounce.net) - Email validation and list cleaning: flags invalid, catch-all, spam-trap, disposable and role addresses, with AI scoring for catch-alls, an email finder, a REST API and an MCP server. 100 free validations a month. Built by the submitter.
 - [Add-to-calendar links in email](https://addtocalendarlab.com/guides/add-to-calendar-link-in-email) - Free guide to adding "add to calendar" buttons that work in Gmail, Outlook and Apple Mail: why JavaScript widgets fail in email, how to build Google/Outlook/Yahoo links and a hosted .ics by hand, and links vs .ics attachments.
 - [Cold Email Checker](https://ignura.com/tools/cold-email-checker) - Free, no-signup check of a cold email's length, reading level, spam words, links, questions and ask; runs in the browser, open source (MIT).
+- [CRM and email calculators](https://kyryllov.com/crm/calculators/) - Free, no-signup calculators for A/B test size and significance, holdout groups, discounts, churn, deliverability and SMS costs. Built by the submitter.
 
 - [EmailTimer.app](https://emailtimer.app) - Live email countdown timers, polls, weather widgets and personalised images that redraw on every open; paste one image tag into any ESP. Free for 5,000 opens a month. Built by the submitter.
 - [Due Date Reminders for Google Sheets](https://addons.greatwork.company/sheets-date-reminders) - Due Date Reminders emails people before the dates in your Google Sheet, on the day, and when a row is overdue. Each notice goes out once. Paid, $4.99/month. Built by the submitter.
