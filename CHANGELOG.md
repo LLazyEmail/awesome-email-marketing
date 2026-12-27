@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- ci: use LLazyEmail/pr-rebase@v1 for auto-rebase and close-superseded ([#587](https://github.com/LLazyEmail/awesome-email-marketing/pull/587))
 - Add DMARCPulse to Deliverability & Testing Tools ([#571](https://github.com/LLazyEmail/awesome-email-marketing/pull/571))
 - Add Domain Audit Free to Deliverability & Testing Tools ([#567](https://github.com/LLazyEmail/awesome-email-marketing/pull/567))
 - Add Mailbite (email verification) ([#566](https://github.com/LLazyEmail/awesome-email-marketing/pull/566))
