@@ -43,6 +43,7 @@ seo:
 - [Email Marketing Pricing Data](https://github.com/saasstackreview/email-marketing-pricing-data) — Open CSV/JSON dataset of published pricing for 14 email marketing tools plus 2 adjacent all-in-one platforms, with verification status, check date, official source URL and price-change history on every row (CC BY 4.0, monitored twice a week). Built by the submitter.
 - [Lead Generation Agency Email Readiness Index](https://github.com/muhalaa/lead-generation-agency-email-readiness-index) - Open dataset of the MX, SPF and DMARC records (DKIM, BIMI and MTA-STS reported) of 348 B2B lead generation and cold email agency domains, read from public DNS on 9 Dec 2026 and graded A to F, with totals by size, country and source and only the agencies graded A or B named, CC BY 4.0. Built by the submitter (ROI Maximizer, itself a lead generation agency).
 - [Tech Stack Switching Report](https://realdatahq.com/reports/tech-stack-switching) - Which email and marketing tools sites added or dropped in monthly HTTP Archive crawls of 445,634 domains, Dec 2025 to Nov 2026 (3,245 sites dropped Mailchimp, 988 added it). Built by the submitter; report readable without an account, site lists paid.
+- [Coupon campaign profit check](https://tsukaeru-check.vercel.app/campaign) - Five questions that show whether your records can tell you if a finished coupon or email campaign made a profit, plus a memo of what to record next time. Free, no sign-up. Built by the submitter.
 
 ## Suggested reading order
 
