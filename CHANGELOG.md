@@ -8,6 +8,8 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add SignalForge Email Deliverability Checker (supersedes #582) ([#591](https://github.com/LLazyEmail/awesome-email-marketing/pull/591))
+- Add Bulk Email & Domain MX Verifier to Deliverability & Testing Tools (supersedes #581) ([#592](https://github.com/LLazyEmail/awesome-email-marketing/pull/592))
 - Add Outreach2day (supersedes #583) ([#590](https://github.com/LLazyEmail/awesome-email-marketing/pull/590))
 - Add CRM and email calculators to Tools for effective work with emails (supersedes #585) ([#589](https://github.com/LLazyEmail/awesome-email-marketing/pull/589))
 - Add AgencyX SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #586) ([#588](https://github.com/LLazyEmail/awesome-email-marketing/pull/588))

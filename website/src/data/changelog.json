@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Add SignalForge Email Deliverability Checker (supersedes #582)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/591",
+    "items": [
+      "Merged pull request #591",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/591"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Add Bulk Email & Domain MX Verifier to Deliverability & Testing Tools (supersedes #581)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/592",
+    "items": [
+      "Merged pull request #592",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/592"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "title": "Add Outreach2day (supersedes #583)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/590",
     "items": [
