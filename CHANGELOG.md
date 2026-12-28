@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Outreach2day (supersedes #583) ([#590](https://github.com/LLazyEmail/awesome-email-marketing/pull/590))
 - Add CRM and email calculators to Tools for effective work with emails (supersedes #585) ([#589](https://github.com/LLazyEmail/awesome-email-marketing/pull/589))
 - Add AgencyX SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #586) ([#588](https://github.com/LLazyEmail/awesome-email-marketing/pull/588))
 - Add SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #537) ([#580](https://github.com/LLazyEmail/awesome-email-marketing/pull/580))

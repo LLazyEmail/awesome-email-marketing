@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Add Outreach2day (supersedes #583)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/590",
+    "items": [
+      "Merged pull request #590",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/590"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "title": "Add CRM and email calculators to Tools for effective work with emails (supersedes #585)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/589",
     "items": [
