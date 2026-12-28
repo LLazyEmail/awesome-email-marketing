@@ -105,7 +105,7 @@ Also listed from the [Miscellaneous](./miscellaneous) page. The same list is in 
 - [The Pricing Newsletter](https://web.archive.org/web/20260403044644/https://taprun.com/contact/) (archived) — Lessons and news articles to help startups and business owners implement pricing strategy.
 - [FBA monthly](https://www.fbamonthly.com/) — The month's most important news articles and blog posts regarding Amazon businesses.
 - [Capital minded](https://capitalminded.com/) — Weekly intelligence brief on navigating the index fund age, understanding the economy, and hacking capitalism.
-- [AngelList Weekly](https://angel.co/newsletters) — The best of the startup world, curated weekly.
+- [AngelList Weekly](https://web.archive.org/web/20230321005615/https://angel.co/newsletters) — The best of the startup world, curated weekly. (archived copy)
 - [Startup Curated](https://startup.curated.co/) — The startup community's newsletter with the best content from and for founders.
 
 ## Awesome news
