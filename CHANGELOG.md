@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add CRM and email calculators to Tools for effective work with emails (supersedes #585) ([#589](https://github.com/LLazyEmail/awesome-email-marketing/pull/589))
 - Add AgencyX SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #586) ([#588](https://github.com/LLazyEmail/awesome-email-marketing/pull/588))
 - Add SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #537) ([#580](https://github.com/LLazyEmail/awesome-email-marketing/pull/580))
 - build(deps): bump docusaurus-markdown-source-plugin from 2.4.0 to 2.5.0 in /website in the npm-minor-patch group ([#607](https://github.com/LLazyEmail/awesome-email-marketing/pull/607))
