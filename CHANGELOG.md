@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- build(deps): bump docusaurus-markdown-source-plugin from 2.4.0 to 2.5.0 in /website in the npm-minor-patch group ([#607](https://github.com/LLazyEmail/awesome-email-marketing/pull/607))
 - Add Autentify Verify ([#568](https://github.com/LLazyEmail/awesome-email-marketing/pull/568))
 - ci: use LLazyEmail/pr-rebase@v1 for auto-rebase and close-superseded ([#587](https://github.com/LLazyEmail/awesome-email-marketing/pull/587))
 - Add DMARCPulse to Deliverability & Testing Tools ([#571](https://github.com/LLazyEmail/awesome-email-marketing/pull/571))
