@@ -61,6 +61,7 @@ Filter on [Explore → automation](/explore?tag=automation).
 ## Ecommerce & outbound
 
 - [JaxSuite AI](https://www.jaxsuite.com) - AI-native cold outreach and CRM platform with built-in warmup, spam testing, and smart sending limits.
+- [BD AI](https://github.com/Mine-FNL/clinchflow-launchpad) - Self-hosted multi-tenant outreach and onboarding app for SaaS teams: cold-email sequences that pause on reply, bounce or unsubscribe, plus public onboarding checklists. Open source (MIT), runs on your own Supabase and Resend accounts. Built by the submitter.
 - [Jilt](https://web.archive.org/web/20211229174345/https://jilt.com/) (archived, discontinued) - eCommerce email marketing for WooCommerce, Shopify, and EDD Jilt
 - [Klinky](https://klinky.io) - A/B testing link shortener: split one campaign link between two destinations and measure which one wins
 - [looot](https://looot.ai) - Pay-per-call data API for outbound lists: find and verify work emails and phones, enrich companies and people, and search companies from one key and one prepaid balance. Remote MCP server and CLI included; a failed call costs nothing, no subscription.
