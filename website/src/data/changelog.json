@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Add AgencyX SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #586)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/588",
+    "items": [
+      "Merged pull request #588",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/588"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "title": "Add SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #537)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/580",
     "items": [
