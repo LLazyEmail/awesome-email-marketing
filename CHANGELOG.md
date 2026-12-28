@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #537) ([#580](https://github.com/LLazyEmail/awesome-email-marketing/pull/580))
 - build(deps): bump docusaurus-markdown-source-plugin from 2.4.0 to 2.5.0 in /website in the npm-minor-patch group ([#607](https://github.com/LLazyEmail/awesome-email-marketing/pull/607))
 - Add Autentify Verify ([#568](https://github.com/LLazyEmail/awesome-email-marketing/pull/568))
 - ci: use LLazyEmail/pr-rebase@v1 for auto-rebase and close-superseded ([#587](https://github.com/LLazyEmail/awesome-email-marketing/pull/587))

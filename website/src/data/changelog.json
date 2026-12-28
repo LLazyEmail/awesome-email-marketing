@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Add SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #537)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/580",
+    "items": [
+      "Merged pull request #580",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/580"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "title": "build(deps): bump docusaurus-markdown-source-plugin from 2.4.0 to 2.5.0 in /website in the npm-minor-patch group",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/607",
     "items": [
