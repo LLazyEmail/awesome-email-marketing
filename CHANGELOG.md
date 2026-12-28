@@ -8,6 +8,14 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add SignalForge Email Deliverability Checker (supersedes #582) ([#591](https://github.com/LLazyEmail/awesome-email-marketing/pull/591))
+- Add Bulk Email & Domain MX Verifier to Deliverability & Testing Tools (supersedes #581) ([#592](https://github.com/LLazyEmail/awesome-email-marketing/pull/592))
+- Add Outreach2day (supersedes #583) ([#590](https://github.com/LLazyEmail/awesome-email-marketing/pull/590))
+- Add CRM and email calculators to Tools for effective work with emails (supersedes #585) ([#589](https://github.com/LLazyEmail/awesome-email-marketing/pull/589))
+- Add AgencyX SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #586) ([#588](https://github.com/LLazyEmail/awesome-email-marketing/pull/588))
+- Add SPF, DKIM & DMARC Checker to Deliverability & Testing Tools (supersedes #537) ([#580](https://github.com/LLazyEmail/awesome-email-marketing/pull/580))
+- build(deps): bump docusaurus-markdown-source-plugin from 2.4.0 to 2.5.0 in /website in the npm-minor-patch group ([#607](https://github.com/LLazyEmail/awesome-email-marketing/pull/607))
+- Add Autentify Verify ([#568](https://github.com/LLazyEmail/awesome-email-marketing/pull/568))
 - ci: use LLazyEmail/pr-rebase@v1 for auto-rebase and close-superseded ([#587](https://github.com/LLazyEmail/awesome-email-marketing/pull/587))
 - Add DMARCPulse to Deliverability & Testing Tools ([#571](https://github.com/LLazyEmail/awesome-email-marketing/pull/571))
 - Add Domain Audit Free to Deliverability & Testing Tools ([#567](https://github.com/LLazyEmail/awesome-email-marketing/pull/567))
