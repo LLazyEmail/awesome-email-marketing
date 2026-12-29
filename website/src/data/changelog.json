@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Add Firecrawl to Growth & Automation Tools (supersedes #573)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/598",
+    "items": [
+      "Merged pull request #598",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/598"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Add HtmlDrag to Email Builders & Templates (supersedes #577)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/595",
+    "items": [
+      "Merged pull request #595",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/595"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "title": "Add SignalForge Email Deliverability Checker (supersedes #582)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/591",
     "items": [
