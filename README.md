@@ -208,6 +208,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 ### Growth & Automation Tools
 
 * [ActiveCampaign](https://activecampaign.com) - Drive growth with customer experience automation
+* [Airscale](https://airscale.io) - Builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads with 30+ data providers and AI research tools. Paid from $49/mo, with a 14-day free trial. Built by the submitter.
 * [Autopilot](https://autopilothq.com) - brings the customer data platform, customer journey marketing, and customer journey analytics together to grow your SaaS business
 * [BacklinkGenie](https://backlinkgenie.com) - AI outreach agent for link building: finds blog posts where your product fits, writes one plain-text pitch per post and sends it from a separate warmed-up mailbox, with follow-ups that stop on reply
 * [Braze](https://www.braze.com/) - Customer engagement platform for cross-channel messaging and journeys.
