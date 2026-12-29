@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Autentify Verify (supersedes #568) ([#572](https://github.com/LLazyEmail/awesome-email-marketing/pull/572))
 - Add Firecrawl to Growth & Automation Tools (supersedes #573) ([#598](https://github.com/LLazyEmail/awesome-email-marketing/pull/598))
 - Add HtmlDrag to Email Builders & Templates (supersedes #577) ([#595](https://github.com/LLazyEmail/awesome-email-marketing/pull/595))
 - Add SignalForge Email Deliverability Checker (supersedes #582) ([#591](https://github.com/LLazyEmail/awesome-email-marketing/pull/591))
