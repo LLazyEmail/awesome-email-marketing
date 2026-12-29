@@ -18,6 +18,7 @@ Useful commands:
 - `npm run build` — production build
 - `npm run serve` — serve the production build locally
 - `npm run lint:docs-links` — fail if a docs page has >20 links without ≥2 `##` sections
+- `node --test tests/*.test.mjs` — run catalog and documentation validation tests (after `npm ci`; requires Node.js 20+)
 - `npm run generate:docs-index` — regenerate `/docs/pages-index` + `/api/v1/docs-pages.json`
 
 ## Search
@@ -65,7 +66,7 @@ Uses the [`auto-changelog`](https://www.npmjs.com/package/auto-changelog) npm pa
 
 GitHub Actions workflows live in [`.github/workflows/`](../.github/workflows):
 
-- `test-deploy.yml` — runs `lint:docs-links` then builds the site on pull requests
+- `test-deploy.yml` — runs `lint:docs-links`, then the catalog and documentation tests in `tests/`, then builds the site on pull requests. New `*.test.mjs` files in `website/tests/` are picked up automatically. The tests check frontmatter, sidebar references, the pilot catalog in `data/`, and freshly generated public catalog data. Catalog generation for these tests happens in a temporary directory and does not change the working tree.
 - `deploy.yml` — builds and deploys to GitHub Pages on pushes to `main`
 - `changelog.yml` — regenerates `CHANGELOG.md` and the docs changelog on each push to `main`
 - `docs-index.yml` — regenerates `docs/pages-index.md` (+ JSON export) when docs pages change on `main`
