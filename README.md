@@ -404,6 +404,7 @@ Docs: [`website/docs/strategy/lifecycle-emails.md`](./website/docs/strategy/life
 - [Your Email Marketing Channel Should Be Driving 25-40% of Ecommerce Revenue](https://www.bigcommerce.com/blog/effective-email-marketing/)
 - [Lifecycle Email Marketing for E-commerce and D2C Brands](https://www.mailmodo.com/guides/lifecycle-email-marketing/)
 - [9 Must-Have Lifecycle Email Marketing Programs for Retailers](https://iterable.com/blog/9-must-have-lifecycle-email-marketing-programs-for-retailers/)
+- [Klaviyo Flow Audit Checklist](https://khancopyx.com/resources/klaviyo-flow-audit-checklist) - Free, printable 34-point checklist for auditing ecommerce email flows: triggers, filters, timing, stale content and copy. No sign-up. Built by the submitter.
 
 ## Personalization and slides
 
