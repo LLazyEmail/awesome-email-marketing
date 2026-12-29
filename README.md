@@ -121,6 +121,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Colorlib](https://colorlib.com) - is the most popular WordPress theme specific online resource which serves over 1 million pageviews each month
 * [DevData HTML Email Builder](https://devdata.windseed.app/tools/html-email-template-builder) - Free browser-local responsive HTML email builder with inline CSS, Outlook MSO VML buttons, WCAG AA contrast checks, and a Gmail 102 KB clipping byte counter. Core builder and copy-HTML free forever, $10 one-time Pro for formal file downloads; 0 KB uploaded. Built by the submitter.
 * [EMAIL.md](https://github.com/kingadow/email-design-md) - A free design system for email that AI can follow, with a Figma checklist, Claude skills and a full demo brand
+* [HtmlDrag](https://htmldrag.com/editors) - Browser-based visual HTML and email editor with drag-and-drop editing, targeted block-scoped AI refinement, and 100+ free no-signup web and email utilities (including Gmail 102 KB size check, dark mode preview, CSS inliner, and accessibility checks). Core editor and utilities free; optional pay-as-you-go credit packs for AI refinement. Built by the submitter.
 * [Mailbakery](https://mailbakery.com) - simply beautiful custom email marketing newsletter templates, design and code email templates for marketing campaigns
 * [MJML](https://mjml.io/) - Open-source markup language for responsive email.
 * [Postcards](https://designmodo.com/postcards) - Create awesome emails with drag & drop simplicity
@@ -215,6 +216,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
 * [DailyStory](https://dailystory.com) - Simple to use email marketing and more
 * [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - Data-backed email marketing skill for AI agents (Claude Code, Codex and others): automation flows, deliverability triage, copy de-slopping, ESP control via MCP with send-safety gates and 19 industry playbooks.
+* [Firecrawl](https://firecrawl.dev) - Find work emails, company firmographics, and live web signals for outbound campaigns using Search, Scrape, and data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/people). Open-source core with a 1,000 credits/month free tier. Built by the submitter.
 * [Friendly](https://friendly.is/automate) - The Privacy Friendly Marketing Automation Software
 * [Froged](https://froged.com) - Optimize your Customer Experience with One Powerful Product
 * [ImagineYourBook](https://www.imagineyourbook.com/book-generators/lead-magnet-ebook) - AI book drafting app that turns your notes or an outline into a full lead-magnet ebook for opt-ins and nurture sequences, with a cover and Word, EPUB or Markdown download. Paid, 7-day trial (card required); drafts need author review.
