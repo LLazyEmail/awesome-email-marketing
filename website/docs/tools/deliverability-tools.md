@@ -63,6 +63,7 @@ Browse with tags on [Explore](/explore).
 - [LeadSets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents: find work emails and verify them (verified, catch-all, unknown, invalid) over REST or MCP. Free 1,000 records, no card.
 
 - [csv-import-preflight](https://github.com/binbin7418-dotcom/csv-import-preflight) - Free, no-signup browser-local preflight and zero-dependency CLI that checks a CSV for duplicate and conflicting emails before HubSpot import. Built by the submitter.
+- [disposable-email-mx](https://github.com/mailvetted/disposable-email-mx) - Open list of the MX servers used by disposable email services, to catch new throwaway domains that domain blocklists miss; updated daily, CC BY 4.0. Built by the submitter.
 
 ## Auth, DNS & monitoring
 
@@ -133,6 +134,7 @@ Browse with tags on [Explore](/explore).
 - [Mailwarm](https://mailwarm.com) - Email warm-up and deliverability tool.
 - [Folderly](https://folderly.com) - Deliverability monitoring and inbox placement insights.
 - [MxToolbox](https://mxtoolbox.com) - DNS, blacklist, and email diagnostics tools.
+- [smtp-bounce-codes](https://github.com/mailvetted/smtp-bounce-codes) - Open dataset that maps real Gmail, Microsoft 365 and Yahoo bounce messages to SMTP codes, with hard/soft and what to do; JSON, updated daily, CC BY 4.0. Built by the submitter.
 
 ## Related
 
