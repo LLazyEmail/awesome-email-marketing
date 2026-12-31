@@ -116,6 +116,7 @@ Browse with tags on [Explore](/explore).
 - [Sparkpost](https://sparkpost.com) - is the world’s first and only predictive email intelligence platform
 - [Warmerly](https://warmerly.com) - Email warmup for Google, Microsoft and SMTP mailboxes plus cold email campaigns, with SPF/DKIM/DMARC monitoring, blocklist checks and inbox placement tests. Free plan.
 
+- [check.adbtd](https://check.adbtd.com) - Send a real email to a one-time address and get a score out of 10 for SPF, DKIM, DMARC and ARC, seven blocklists, reverse DNS, MTA-STS, headers and content, with a fix for each problem. Free, no-signup, 10 tests/day. Built by the submitter.
 - [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 - [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
 - [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
