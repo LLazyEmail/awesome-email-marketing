@@ -46,6 +46,8 @@ Filter on [Explore → automation](/explore?tag=automation).
 - [BacklinkGenie](https://backlinkgenie.com) - AI outreach agent for link building: finds blog posts where your product fits, writes one plain-text pitch per post and sends it from a separate warmed-up mailbox, with follow-ups that stop on reply
 - [Braze](https://www.braze.com/) - Customer engagement platform for cross-channel messaging and journeys.
 - [Customer.io](https://customer.io) - Build your dream messaging workflows (send targeted emails, push notifications, and SMS (Indie Hacker))
+- [DafTipul B2B Website Contact & Tech Stack Enricher](https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher) - Enrich company domains with publicly listed business emails, phone numbers and social profiles, plus MX, SPF and DMARC records and website technologies. Paid, pay per result. Built by the submitter.
+
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
 - [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - Data-backed email marketing skill for AI agents (Claude Code, Codex and others): automation flows, deliverability triage, copy de-slopping, ESP control via MCP with send-safety gates and 19 industry playbooks.
 - [Friendly](https://friendly.is/automate) - The Privacy Friendly Marketing Automation Software
