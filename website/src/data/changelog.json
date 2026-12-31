@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "fix(website): update vulnerable dependencies in lockfile",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/613",
+    "items": [
+      "Merged pull request #613",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/613"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "Add Autentify Verify (supersedes #568)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/572",
