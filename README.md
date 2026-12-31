@@ -131,6 +131,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 ### Deliverability & Testing Tools
 
 - [Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/email-deliverability-checker) - Free no-signup DNS email deliverability checker (MX, SPF, DKIM, DMARC) with a 0-100 score, copy-paste DNS fixes, and shareable audit links. Built by the submitter.
+- [UtterVerify SPF, DKIM and DMARC Checker](https://utterverify.com/tools/spf-dkim-dmarc-checker/) - Checks a public domain’s SPF and DMARC records and an optional DKIM selector via Google Public DNS. Free, no signup. Built by the submitter.
 - [SignalForge Email Deliverability Checker](https://signalforgeapps.com/tools/email-deliverability-checker/) - Free, no-signup SPF, DKIM, DMARC, and MX record checker with a 0-100 deliverability score. Built by the submitter.
 - [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free, no-signup browser DNS workbench checking recursive SPF lookups (RFC 7208), 12+ DKIM selectors, DMARC alignment, BIMI, and 2026 Google/Yahoo/Microsoft bulk-sender compliance via Cloudflare DoH. Built by the submitter.
 * [Canny Pigeons](https://cannypigeons.com) - DMARC monitoring that walks you to p=reject: DNS drift alerts, IP threat intel, and free first domain with hosted DMARC.
