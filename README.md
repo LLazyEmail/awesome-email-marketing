@@ -95,6 +95,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Mailerlite](https://mailerlite.com/pricing) - Pricing mailerlite
 * [Mailglee](https://mailglee.com) - Email newsletters with a block editor in your brand, AI writing and double opt-in signup forms, billed only for the people subscribed today. No free plan; a free trial, then from $7/month. Built by the submitter.
 * [NoCodeLetters](https://nocodeletters.com) - Send your newsletters directly from Notion
+* [PonyMail](https://ponymail.io) - Newsletters and transactional email on separate streams, through a dashboard, HTTP API, SMTP or MCP, with data stored in Germany. Free plan: 10 previews a day; customer sending from €20/month. Built by the submitter.
 * [Revue](https://web.archive.org/web/20221201193739/https://www.getrevue.co/) - Editorial newsletters tool for writers and publishers (archived copy; Revue shut down in January 2023)
 * [Sendfox](https://sendfox.com) - Start a newsletter without money
 * [Substack](https://substack.com) - Paid newsletters made simple
