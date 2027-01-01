@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Add Scrapevia Email Typo and Format Checker to Deliverability & Testing Tools (supersedes #579)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/593",
+    "items": [
+      "Merged pull request #593",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/593"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "fix(website): update vulnerable dependencies in lockfile",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/613",
