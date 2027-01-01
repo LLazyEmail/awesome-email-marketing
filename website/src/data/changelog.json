@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-01",
+    "title": "Add Autotouch AI to Delivery, outbound & infrastructure-owned (supersedes #570)",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/599",
+    "items": [
+      "Merged pull request #599",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/599"
+    ]
+  },
+  {
+    "date": "2027-01-01",
     "title": "Add Scrapevia Email Typo and Format Checker to Deliverability & Testing Tools (supersedes #579)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/593",
     "items": [
