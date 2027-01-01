@@ -8,6 +8,7 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Scrapevia Email Typo and Format Checker to Deliverability & Testing Tools (supersedes #579) ([#593](https://github.com/LLazyEmail/awesome-email-marketing/pull/593))
 - fix(website): update vulnerable dependencies in lockfile ([#613](https://github.com/LLazyEmail/awesome-email-marketing/pull/613))
 - Add Autentify Verify (supersedes #568) ([#572](https://github.com/LLazyEmail/awesome-email-marketing/pull/572))
 - Add Firecrawl to Growth & Automation Tools (supersedes #573) ([#598](https://github.com/LLazyEmail/awesome-email-marketing/pull/598))
