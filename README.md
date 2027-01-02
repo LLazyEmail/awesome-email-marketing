@@ -145,6 +145,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Sendgrid](https://sendgrid.com) - Email delivery service
 * [Sparkpost](https://sparkpost.com) - is the world’s first and only predictive email intelligence platform
 * [Inboxproof](https://inboxproof-phi.vercel.app/) - Free, no-signup email deliverability audit: SPF, DKIM, DMARC, TLS and IP reputation in ~30s, with a spam-risk score.
+* [VeriBulk](https://veribulk.com/) - Checks email lists for invalid mailboxes, disposable addresses and role accounts. Free tier includes 200 credits on signup. Built by the submitter.
 * [Bulk Email Verifier](https://apify.com/wintersworks/bulk-email-verifier-dns) - Clean a list before sending: syntax, MX lookup, disposable/role/typo flags and a 0-100 score, DNS only (no SMTP pings). $0.70 per 1,000 emails.
 * [Email Forgery Check](https://stephen-psaradellis.github.io/demos/email-forgery-check.html) - Free, no-signup check of whether anyone can send mail as your domain: reads SPF, DMARC, common DKIM selectors and MX from public DNS in your browser and explains each gap in plain words. MIT, open source. ([source](https://github.com/Stephen-Psaradellis/email-forgery-check))
 * [SPF, DKIM and DMARC alignment lesson](https://artigram.cafeboon.com/p/wpjtfzc) - Free, no-signup explorable lesson: flip the envelope sender, the DKIM signing domain and the alignment mode, guess six cases and break the SPF 10-lookup limit. Runs in the browser. Posted on ArtiGram, which I built.
@@ -321,7 +322,6 @@ Docs: [`website/docs/tools/automation-platforms.md`](./website/docs/tools/automa
 - [Password reset email design: best practices, checklist & template](https://postmarkapp.com/guides/password-reset-email-best-practices)
 - [DNSai](https://dnsai.com/dns-tools/) - Free SPF, DKIM and DMARC checkers, plus DNS/WHOIS lookups and email-header analysis; no signup.
 - [Campaign Cleaner](https://campaigncleaner.com) - Spam checker, Font Color Adjuster, Blacklist Link Checker, Broken Link Checker, CSS Inliner, HTML Sanitizer, Non-ASCII replacement, Font-Size Adjuster, and more.
-* [VeriBulk](https://veribulk.com/) - Checks email lists for invalid mailboxes, disposable addresses and role accounts. Free tier includes 200 credits on signup. Built by the submitter.
 * [SimpleVerifier](https://simpleverifier.com) - Email list verification with a live SMTP mailbox check: each address comes back valid, risky or invalid with a reason, and catch-all or unconfirmed mailboxes stay risky. Free checks to start, then monthly plans; API and MCP server on paid plans.
 * [Email Validation](https://email-validation.org/) - Validate email addresses in bulk or via API/MCP, one-time packs from $22 for 10,000 credits, up to 500 free credits.
 * [APIVerve](https://apiverve.com/) - Email validation and sender-authentication APIs: address validation (format, MX, disposable, role and free-provider flags), a disposable email checker, MX lookup, and SPF, DKIM, DMARC and BIMI record validators. Free plan of 200 credits a month, no card required.

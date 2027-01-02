@@ -41,6 +41,7 @@ Browse with tags on [Explore](/explore).
 
 ## List cleaning & verification
 
+- [VeriBulk](https://veribulk.com/) - Checks email lists for invalid mailboxes, disposable addresses and role accounts. Free tier includes 200 credits on signup. Built by the submitter.
 - [Bulk Email Verifier](https://apify.com/wintersworks/bulk-email-verifier-dns) - Clean a list before sending: syntax, MX lookup, disposable/role/typo flags and a 0-100 score, DNS only (no SMTP pings). $0.70 per 1,000 emails.
 - [Email Verifier & Validator](https://apify.com/pennydata/bulk-email-validator-no-smtp) - Bulk list check: syntax, DNS/MX, disposable, role and free-provider flags; no SMTP probing. Pay per event on Apify: $0.0008 per email ($0.80 per 1,000).
 - [Email List Cleaner](https://apify.com/tidytools/bulk-email-validator) - Bulk list cleaning before a send: syntax, MX, disposable, role and free-provider checks with typo suggestions; no SMTP probing. Pay per use ($0.50 per 1,000 addresses).
@@ -58,7 +59,6 @@ Browse with tags on [Explore](/explore).
 - [Autentify Verify](https://autentify.io/email-verifier/) - Email verification for single addresses, CSV lists up to 5,000 rows and an HTTP API: catch-all, disposable and non-existent mailbox detection, a reason and recommended action per address; inconclusive results not charged, free credits to start. Built by the submitter.
 - [Scrapevia Email Typo and Format Checker](https://scrapevia.com/free-email-checker) - Free, no-signup check of a pasted email list: bad formats, typos like gmial.com with the fix, shared and temporary addresses, and duplicates. Runs in the browser, so the list is not uploaded. No mailbox check. Built by the submitter.
 - [Mailcheck](https://mailcheck.moersbergerit.de/en/) - GDPR-compliant email verification web tool and REST API (hosted in Germany): syntax, MX/DNS, disposable-domain, role-address and typo checks. Free browser checks and 500 free API checks/month without a credit card. Built by the submitter.
-- [VeriBulk](https://veribulk.com/) - Checks email lists for invalid mailboxes, disposable addresses and role accounts. Free tier includes 200 credits on signup. Built by the submitter.
 - [SimpleVerifier](https://simpleverifier.com) - Email list verification with a live SMTP mailbox check: each address comes back valid, risky or invalid with a reason, and catch-all or unconfirmed mailboxes stay risky. Free checks to start, then monthly plans; API and MCP server on paid plans.
 - [Email Validation](https://email-validation.org/) - Validate email addresses in bulk or via API/MCP, one-time packs from $22 for 10,000 credits, up to 500 free credits.
 - [APIVerve](https://apiverve.com/) - Email validation and sender-authentication APIs: address validation (format, MX, disposable, role and free-provider flags), a disposable email checker, MX lookup, and SPF, DKIM, DMARC and BIMI record validators. Free plan of 200 credits a month, no card required.
