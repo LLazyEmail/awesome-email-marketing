@@ -193,6 +193,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
 * [AuthFix](https://authfix.app) - Free, no-signup checker for a domain's SPF, DKIM, DMARC and MX records, with a 0-100 score and plain-English findings, plus a free public JSON API and remote MCP server ([developers](https://authfix.app/developers)). Freemium: optional paid Fix Kit ($59 once) and Watch monitoring ($15/month). Built by the submitter.
 
+* [check.adbtd](https://check.adbtd.com) - Send a real email to a one-time address and get a score out of 10 for SPF, DKIM, DMARC and ARC, seven blocklists, reverse DNS, MTA-STS, headers and content, with a fix for each problem. Free, no-signup, 10 tests/day. Built by the submitter.
 * [dmarcian](https://dmarcian.com/) - DMARC implementation and monitoring platform.
 * [DMARCmetric](https://dmarcmetric.com) - DMARC monitoring: turns aggregate reports into named senders, SPF/DKIM alignment per source and plain-English summaries, with email alerts. Free plan for 1 domain (10,000 messages a month, no card). Built by the submitter.
 * [EasyDMARC](https://easydmarc.com/) - DMARC monitoring and email authentication management.
