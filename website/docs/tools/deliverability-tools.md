@@ -100,6 +100,7 @@ Browse with tags on [Explore](/explore).
 - [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Free, no-signup browser generator for DMARC and SPF DNS TXT records with a live RFC 7208 10-lookup counter and 255-character check. Built by the submitter.
 - [secu.tools Mail Auth](https://secu.tools/mail) - Free, no-signup SPF lookup counter (10-lookup limit & cycle detection), DMARC/DKIM/MTA-STS/BIMI analyzer, and live test inbox. Built by the submitter.
 - [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free, no-signup browser DNS workbench checking recursive SPF lookups (RFC 7208), 12+ DKIM selectors, DMARC alignment, BIMI, and 2026 Google/Yahoo/Microsoft bulk-sender compliance via Cloudflare DoH. Built by the submitter.
+- [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Free, no-signup DNS-over-HTTPS checker for a public domain's DMARC, SPF, DNSSEC, CAA, SMTP TLS-RPT, MX, and MTA-STS records with a 0-100 score and a browser-verifiable SHA-256 receipt. Built by the submitter.
 
 ## Testing, warmup & delivery
 
