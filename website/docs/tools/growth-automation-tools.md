@@ -67,6 +67,7 @@ Filter on [Explore → automation](/explore?tag=automation).
 - [looot](https://looot.ai) - Pay-per-call data API for outbound lists: find and verify work emails and phones, enrich companies and people, and search companies from one key and one prepaid balance. Remote MCP server and CLI included; a failed call costs nothing, no subscription.
 - [Omnisend](https://omnisend.com) - is an omnichannel marketing automation platform for growth-focused ecommerce businesses
 - [SalesLabel](https://sales-label.com) - White-label outbound email automation for B2B agencies. Multi-channel email + LinkedIn workflows with unlimited sending inboxes and built-in deliverability.
+- [Synter](https://synterai.com/mcp) - Open-source (MIT) GTM and outbound MCP server for AI agents: zero-account cold email drafting (draft_cold_outbound), 16 outbound sequence and inbox-health tools, plus Klaviyo, Loops, HubSpot, and 30+ ad network integrations. Free MIT server and own-account reads; paid plans from $20/month. Built by the submitter.
 
 ## Related
 
