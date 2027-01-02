@@ -232,6 +232,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Omnisend](https://omnisend.com) - is an omnichannel marketing automation platform for growth-focused ecommerce businesses
 * [Palabra](https://web.archive.org/web/20210118035739/https://palabra.io/) (archived) - Automate your product-led growth
 * [SalesLabel](https://sales-label.com) - White-label outbound email automation for B2B agencies. Multi-channel email + LinkedIn workflows with unlimited sending inboxes and built-in deliverability.
+* [Synter](https://synterai.com/mcp) - Open-source (MIT) GTM and outbound MCP server for AI agents: zero-account cold email drafting (draft_cold_outbound), 16 outbound sequence and inbox-health tools, plus Klaviyo, Loops, HubSpot, and 30+ ad network integrations. Free MIT server and own-account reads; paid plans from $20/month. Built by the submitter.
 * [UnderSend](https://undersend.com) - Create and send personalized marketing campaing to your users based on their activities and properties. It`s ideal for SAAS
 
 ### Email Service Providers
