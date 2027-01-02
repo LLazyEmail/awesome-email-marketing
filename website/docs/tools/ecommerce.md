@@ -40,6 +40,7 @@ seo:
 - [Encharge](https://encharge.io/)
 - [Newsletter2go](https://docs.newsletter2go.com/)
 - [Signal by StackEnhance](https://chromewebstore.google.com/detail/mpfjcjihiidnighpfhmpoodigeedehkk) - Free Chrome extension: on any online store, see when it last sent a marketing email, how often it sends and its latest subject lines; covers 1,000+ stores, mostly in the Nordics and Germany.
+- [WareRushAI](https://warerushai.com/) - European multichannel e-commerce hub (POS, 3PL, and BaseLinker/Stocky migration) with automated uncollected-parcel recovery triggers, modular zero-clutter auto-save UI, and 0% GMV commission.
 
 - [Omnisend](https://www.omnisend.com) - Ecommerce email and SMS automation with product recommendations and flows.
 - [Drip](https://www.drip.com) - Ecommerce-focused email marketing and automation.

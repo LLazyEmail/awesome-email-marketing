@@ -268,6 +268,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 - [Encharge](https://encharge.io/)
 - [Newsletter2go](https://docs.newsletter2go.com/)
 - [Signal by StackEnhance](https://chromewebstore.google.com/detail/mpfjcjihiidnighpfhmpoodigeedehkk) - Free Chrome extension: on any online store, see when it last sent a marketing email, how often it sends and its latest subject lines; covers 1,000+ stores, mostly in the Nordics and Germany.
+- [WareRushAI](https://warerushai.com/) - European multichannel e-commerce hub (POS, 3PL, and BaseLinker/Stocky migration) with automated uncollected-parcel recovery triggers, modular zero-clutter auto-save UI, and 0% GMV commission.
 
 ## Automation Email Marketing platform
 
