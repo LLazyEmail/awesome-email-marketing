@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-02",
+    "title": "Add Grade Your Mail to Deliverability & Testing Tools",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/602",
+    "items": [
+      "Merged pull request #602",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/602"
+    ]
+  },
+  {
+    "date": "2027-01-02",
     "title": "Add Coupon campaign profit check to Data Driven Email Marketing",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/601",
     "items": [
