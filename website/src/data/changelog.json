@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-02",
+    "title": "Add Coupon campaign profit check to Data Driven Email Marketing",
+    "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/601",
+    "items": [
+      "Merged pull request #601",
+      "https://github.com/LLazyEmail/awesome-email-marketing/pull/601"
+    ]
+  },
+  {
+    "date": "2027-01-02",
     "title": "Add Mailcheck and DMARC-Check to Deliverability & Testing Tools (supersedes #576)",
     "href": "https://github.com/LLazyEmail/awesome-email-marketing/pull/596",
     "items": [
