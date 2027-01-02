@@ -29,3 +29,9 @@ entries:
     section: Deliverability & Testing Tools
     tags: [deliverability, email-verification, cold-email]
     disclosure: Built by the submitter
+  - name: Airscale
+    url: https://airscale.io
+    description: "Builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads with 30+ data providers and AI research tools. Paid from $49/mo, with a 14-day free trial."
+    section: Growth & Automation Tools
+    tags: [outbound, lead-generation, data-enrichment, ai]
+    disclosure: Built by the submitter

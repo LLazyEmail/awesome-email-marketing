@@ -60,6 +60,7 @@ Filter on [Explore → automation](/explore?tag=automation).
 
 ## Ecommerce & outbound
 
+- [Airscale](https://airscale.io) - Builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads with 30+ data providers and AI research tools. Paid from $49/mo, with a 14-day free trial. Built by the submitter.
 - [Firecrawl](https://firecrawl.dev) - Find work emails, company firmographics, and live web signals for outbound campaigns using Search, Scrape, and data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/people). Open-source core with a 1,000 credits/month free tier. Built by the submitter.
 - [JaxSuite AI](https://www.jaxsuite.com) - AI-native cold outreach and CRM platform with built-in warmup, spam testing, and smart sending limits.
 - [Jilt](https://web.archive.org/web/20211229174345/https://jilt.com/) (archived, discontinued) - eCommerce email marketing for WooCommerce, Shopify, and EDD Jilt
