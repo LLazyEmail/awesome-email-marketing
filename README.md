@@ -94,6 +94,7 @@ Explore filters: [esp](https://llazyemail.github.io/awesome-email-marketing/expl
 * [Ghost](https://ghost.org/) - Open-source publishing platform with newsletters and memberships.
 * [Mailerlite](https://mailerlite.com/pricing) - Pricing mailerlite
 * [Mailglee](https://mailglee.com) - Email newsletters with a block editor in your brand, AI writing and double opt-in signup forms, billed only for the people subscribed today. No free plan; a free trial, then from $7/month. Built by the submitter.
+* [Newsletter Revenue & Sponsorship Calculator](https://howto-earnmoney.com/tools/newsletter-revenue-calculator/) - Free calculator to estimate monthly and yearly newsletter income from sponsorships (CPM or flat fee), paid subscriptions, and affiliate clicks on beehiiv, Kit, or Substack. Built by the submitter.
 * [NoCodeLetters](https://nocodeletters.com) - Send your newsletters directly from Notion
 * [Revue](https://web.archive.org/web/20221201193739/https://www.getrevue.co/) - Editorial newsletters tool for writers and publishers (archived copy; Revue shut down in January 2023)
 * [Sendfox](https://sendfox.com) - Start a newsletter without money
