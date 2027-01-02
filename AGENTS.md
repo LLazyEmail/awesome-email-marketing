@@ -153,3 +153,7 @@ The existing `website/static/api/v1/catalog.json` (generated from docs pages) re
 - Live site: https://llazyemail.github.io/awesome-email-marketing/
 - Contributing: see root `README.md` and any `CONTRIBUTING` notes
 - Org-wide agent conventions: see the LLazyEmail organization profile
+
+## Catalog and documentation tests
+
+After installing dependencies with `npm ci` in `website/`, run `node --test tests/*.test.mjs` from that directory to validate catalog data, docs frontmatter, and sidebar references. The `test-deploy.yml` workflow runs these tests automatically before building the site.

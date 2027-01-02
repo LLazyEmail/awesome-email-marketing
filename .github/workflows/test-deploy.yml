@@ -7,6 +7,10 @@ on:
     paths:
       - 'website/**'
       - '.github/workflows/**'
+      - 'AGENTS.md'
+      - 'README.md'
+      - 'data/**'
+      - 'scripts/generate-from-catalog.py'
 
 jobs:
   test-deploy:
@@ -14,4 +18,4 @@ jobs:
     with:
       working-directory: website
       cache-dependency-path: website/package-lock.json
-      prebuild-command: npm run lint:docs-links
+      prebuild-command: npm run lint:docs-links && node --test tests/*.test.mjs
